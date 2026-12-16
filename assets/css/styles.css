@@ -1,0 +1,224 @@
+:root {
+  --navy: #173B59;
+  --charcoal: #202B35;
+  --gold: #C5A15B;
+  --offwhite: #F5F5F3;
+  --softgrey: #E8E8E5;
+}
+
+html,
+body {
+  overflow-x: hidden;
+  background-color: #FFFFFF;
+  color: #202B35;
+  font-family: 'Poppins', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6, .font-serif {
+  font-family: 'Optima', 'Candara', sans-serif;
+}
+
+p {
+  font-family: 'Poppins', system-ui, sans-serif;
+}
+
+/* Editorial underline hover */
+.nav-link {
+  position: relative;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 1px;
+  background-color: #C5A15B;
+  transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* Header scrolled state */
+#site-header.is-scrolled {
+  background-color: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid #E8E8E5;
+  box-shadow: 0 4px 28px rgba(23, 59, 89, 0.05);
+}
+
+#site-header.is-scrolled .header-text {
+  color: #202B35;
+}
+
+#site-header.is-scrolled .header-subtext {
+  color: rgba(32, 43, 53, 0.65);
+}
+
+/* Hero slide transitions & luxury Ken Burns */
+.hero-slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 1.4s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.hero-slide.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.hero-slide img {
+  transform: scale(1.08);
+  transition: transform 9s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hero-slide.active img {
+  transform: scale(1);
+}
+
+/* Sticky Curtain Architectural Interlude (True GSAP Pin + Vertical Scroll Glide) */
+.sticky-interlude-wrap {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  background-color: #202B35;
+}
+
+.sticky-interlude-media {
+  position: relative;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+.sticky-interlude-media img {
+  position: absolute;
+  top: -15%;
+  left: 0;
+  width: 100%;
+  height: 130%;
+  object-fit: cover;
+  will-change: transform;
+}
+
+.section-over-sticky {
+  position: relative;
+  z-index: 20;
+  background-color: #FFFFFF;
+  box-shadow: 0 -30px 70px rgba(0, 0, 0, 0.22);
+}
+
+/* Featured Projects Full-Viewport Horizontal Showcase */
+.projects-h-viewport {
+  width: 100vw;
+  overflow: hidden;
+}
+
+.projects-h-track {
+  display: flex;
+  gap: 0;
+  will-change: transform;
+}
+
+.project-h-panel {
+  width: 100vw;
+  flex-shrink: 0;
+}
+
+@media (max-width: 1023px) {
+  .projects-h-viewport {
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .projects-h-viewport::-webkit-scrollbar {
+    display: none;
+  }
+
+  .project-h-panel {
+    scroll-snap-align: start;
+  }
+}
+
+/* Editorial Card Hover Zoom */
+.editorial-card-img {
+  transition: transform 1.05s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.editorial-card:hover .editorial-card-img {
+  transform: scale(1.05);
+}
+
+/* Business Showcase Track */
+.business-track {
+  display: flex;
+  transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+/* FAQ Accordion smooth height */
+.faq-content {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.faq-item.open .faq-content {
+  grid-template-rows: 1fr;
+}
+
+.faq-inner {
+  overflow: hidden;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F5F5F3;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #173B59;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C5A15B;
+}
+
+/* Scroll line animation */
+@keyframes scrollLine {
+  0% {
+    transform: translateY(-100%);
+  }
+
+  100% {
+    transform: translateY(100%);
+  }
+}
+
+.animate-scroll-line {
+  animation: scrollLine 2.2s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,1436 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vinod Group of Companies | Building Trust. Creating Landmarks.</title>
+    <meta name="description"
+        content="Established in 1997 in Jodhpur, Rajasthan, Vinod Group of Companies is a diversified business group across real estate, hospitality, financial services, and social development." />
+    <link rel="icon" href="https://www.vinodgroup.com/wp-content/uploads/2017/04/favicon.png" type="image/png" />
+
+    <!-- Google Fonts: Poppins + Optima Webfont -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.cdnfonts.com/css/optima" rel="stylesheet" />
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#173B59',
+                        charcoal: '#202B35',
+                        gold: '#C5A15B',
+                        'gold-light': '#D9BA7A',
+                        offwhite: '#F5F5F3',
+                        softgrey: '#E8E8E5',
+                    },
+                    fontFamily: {
+                        serif: ['"Optima"', 'Candara', 'sans-serif'],
+                        sans: ['"Poppins"', 'system-ui', 'sans-serif'],
+                    },
+                    letterSpacing: {
+                        editorial: '0.24em',
+                    }
+                }
+            }
+        };
+    </script>
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="assets/css/styles.css" />
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- GSAP & ScrollTrigger CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+
+<body class="bg-white text-charcoal selection:bg-gold selection:text-white">
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 1: HEADER / NAVIGATION                                        -->
+    <!-- ===================================================================== -->
+    <header id="site-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500 py-5">
+        <div class="max-w-[1440px] mx-auto px-6 md:px-12 flex items-center justify-between">
+
+            <!-- Brand Logo -->
+            <a href="#hero" class="flex items-center gap-3.5 group focus:outline-none"
+                aria-label="Vinod Group of Companies Home">
+                <div class="bg-white/95 px-2.5 py-1.5 shadow-sm">
+                    <img src="https://www.vinodgroup.com/wp-content/uploads/2020/12/cropped-logo_01.png"
+                        alt="Vinod Group of Companies Logo" class="h-8 md:h-9 w-auto object-contain" />
+                </div>
+                <div class="hidden sm:block pl-1">
+                    <span
+                        class="header-text block   text-lg tracking-[0.18em] uppercase font-medium text-white transition-colors duration-300">Vinod
+                        Group</span>
+                    <span
+                        class="header-subtext block text-[10px] tracking-[0.26em] uppercase text-white/75 transition-colors duration-300">Est.
+                        1997 · Jodhpur</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden lg:flex items-center gap-10" aria-label="Primary Navigation">
+                <a href="#hero"
+                    class="nav-link header-text text-[11px] uppercase tracking-[0.24em] font-medium text-white hover:text-gold transition-colors">Home</a>
+                <a href="#about"
+                    class="nav-link header-text text-[11px] uppercase tracking-[0.24em] font-medium text-white hover:text-gold transition-colors">About
+                    Us</a>
+
+                <div class="relative group">
+                    <a href="#businesses"
+                        class="nav-link header-text text-[11px] uppercase tracking-[0.24em] font-medium text-white hover:text-gold transition-colors inline-flex items-center gap-1.5 py-2">
+                        Our Businesses
+                        <i data-lucide="chevron-down"
+                            class="w-3.5 h-3.5 transition-transform duration-300 group-hover:rotate-180"></i>
+                    </a>
+                    <div
+                        class="absolute left-0 top-full pt-3 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300">
+                        <div class="w-72 bg-white border border-softgrey shadow-xl py-3">
+                            <a href="#businesses" class="block px-6 py-3 hover:bg-offwhite transition-colors">
+                                <span class="block text-[10px] tracking-[0.22em] uppercase text-gold font-semibold">Real
+                                    Estate</span>
+                                <span class="block text-sm font-medium text-charcoal">Vinod Infra Developers Ltd.</span>
+                            </a>
+                            <a href="#businesses" class="block px-6 py-3 hover:bg-offwhite transition-colors">
+                                <span
+                                    class="block text-[10px] tracking-[0.22em] uppercase text-gold font-semibold">Hotels
+                                    &amp; Hospitality</span>
+                                <span class="block text-sm font-medium text-charcoal">Siddharth Hotels</span>
+                            </a>
+                            <a href="#businesses" class="block px-6 py-3 hover:bg-offwhite transition-colors">
+                                <span
+                                    class="block text-[10px] tracking-[0.22em] uppercase text-gold font-semibold">Shares
+                                    &amp; Commodities</span>
+                                <span class="block text-sm font-medium text-charcoal">Vinod Shares Limited</span>
+                            </a>
+                            <a href="#social-responsibility"
+                                class="block px-6 py-3 hover:bg-offwhite transition-colors">
+                                <span
+                                    class="block text-[10px] tracking-[0.22em] uppercase text-gold font-semibold">Social
+                                    Services</span>
+                                <span class="block text-sm font-medium text-charcoal">Siddharth Social Services</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="#projects"
+                    class="nav-link header-text text-[11px] uppercase tracking-[0.24em] font-medium text-white hover:text-gold transition-colors">Projects</a>
+                <a href="#contact"
+                    class="nav-link header-text text-[11px] uppercase tracking-[0.24em] font-medium text-white hover:text-gold transition-colors">Contact</a>
+            </nav>
+
+            <!-- Desktop CTA & Mobile Menu Toggle -->
+            <div class="flex items-center gap-4">
+                <a href="#enquiry"
+                    class="hidden md:inline-flex items-center gap-2 px-6 py-3 bg-gold hover:bg-navy text-white text-[11px] uppercase tracking-[0.22em] font-semibold transition-all duration-300">
+                    <span>Enquire Now</span>
+                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                </a>
+
+                <button id="mobile-menu-btn" type="button"
+                    class="lg:hidden header-text text-white p-2 focus:outline-none" aria-label="Open Navigation Menu"
+                    aria-expanded="false">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer"
+        class="fixed inset-0 z-50 bg-charcoal text-white transform translate-x-full transition-transform duration-500 ease-out flex flex-col justify-between p-8 lg:hidden"
+        aria-hidden="true">
+        <div class="flex items-center justify-between border-b border-white/10 pb-6">
+            <span class="  text-2xl tracking-[0.2em] uppercase text-white">Vinod Group</span>
+            <button id="mobile-close-btn" type="button" class="p-2 text-white hover:text-gold transition-colors"
+                aria-label="Close Navigation Menu">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <nav class="flex flex-col gap-6 my-auto" aria-label="Mobile Navigation">
+            <a href="#hero" class="mobile-nav-link   text-3xl text-white hover:text-gold transition-colors">Home</a>
+            <a href="#about" class="mobile-nav-link   text-3xl text-white hover:text-gold transition-colors">About
+                Us</a>
+            <a href="#businesses" class="mobile-nav-link   text-3xl text-white hover:text-gold transition-colors">Our
+                Businesses</a>
+            <a href="#projects"
+                class="mobile-nav-link   text-3xl text-white hover:text-gold transition-colors">Projects</a>
+            <a href="#leadership"
+                class="mobile-nav-link   text-3xl text-white hover:text-gold transition-colors">Chairman's
+                Desk</a>
+            <a href="#contact"
+                class="mobile-nav-link   text-3xl text-white hover:text-gold transition-colors">Contact</a>
+        </nav>
+
+        <div class="border-t border-white/10 pt-6 space-y-4">
+            <a href="#enquiry"
+                class="mobile-nav-link block w-full text-center py-3.5 bg-gold text-white text-xs uppercase tracking-[0.22em] font-semibold">
+                Enquire Now
+            </a>
+            <p class="text-xs text-white/60 text-center">401, Vinod Tower, Jodhpur · +91 95294 00400</p>
+        </div>
+    </div>
+
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 2: HERO SECTION (Ultra-Luxury Editorial Entrance)             -->
+    <!-- ===================================================================== -->
+    <section id="hero" class="relative min-h-screen flex items-end pb-20 md:pb-28 pt-36 overflow-hidden bg-charcoal">
+        <div id="hero-slides" class="absolute inset-0 z-0">
+            <div class="hero-slide active">
+                <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2200&q=85"
+                    alt="Modern corporate architecture representing Vinod Group of Companies"
+                    class="w-full h-full object-cover object-center" />
+            </div>
+            <div class="hero-slide">
+                <img src="https://www.vinodgroup.com/wp-content/uploads/2020/12/Siddharth-Residency_Entire-Building-1-min__1608099849_171.79.177.55.jpg"
+                    alt="Siddharth Residency by Vinod Infra Developers Ltd."
+                    class="w-full h-full object-cover object-center" />
+            </div>
+            <div class="hero-slide">
+                <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=2200&q=85"
+                    alt="Luxury hospitality architecture representing Siddharth Hotels"
+                    class="w-full h-full object-cover object-center" />
+            </div>
+            <!-- Refined Cinematic Overlays -->
+            <div class="absolute inset-0 bg-gradient-to-t from-charcoal/90 via-charcoal/35 to-charcoal/60"></div>
+            <div class="absolute inset-0 bg-navy/20 mix-blend-multiply"></div>
+        </div>
+
+        <!-- Subtle Vertical Architectural Framing Line -->
+        <div class="hidden lg:block absolute left-12 top-32 bottom-28 w-[1px] bg-white/15 z-10 pointer-events-none">
+        </div>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 max-w-[1440px] mx-auto px-6 md:px-12 lg:pl-24 w-full">
+            <div class="grid lg:grid-cols-12 gap-10 items-end">
+                <div class="lg:col-span-8">
+                    <div class="hero-reveal flex items-center gap-3.5 mb-7">
+                        <span class="w-10 h-[1px] bg-gold"></span>
+                        <span class="text-gold text-[11px] uppercase tracking-[0.34em] font-medium">Vinod Group of
+                            Companies</span>
+                    </div>
+
+                    <h1
+                        class="hero-reveal   text-5xl sm:text-6xl md:text-7xl lg:text-[5.5rem] text-white font-normal leading-[1.02] tracking-tight mb-7">
+                        Building Trust.<br />
+                        <span class="italic  text-white/95">Creating Landmarks.</span>
+                    </h1>
+
+                    <p class="hero-reveal text-white/80 text-base md:text-lg max-w-xl leading-relaxed font-light mb-11">
+                        A legacy of excellence across real estate, hospitality, financial services and social
+                        development.
+                    </p>
+
+                    <div class="hero-reveal flex flex-wrap items-center gap-4">
+                        <a href="#businesses"
+                            class="group inline-flex items-center gap-3 px-8 py-4 bg-gold hover:bg-white text-white hover:text-charcoal text-[11px] uppercase tracking-[0.24em] font-semibold transition-all duration-300">
+                            <span>Explore Our Businesses</span>
+                            <i data-lucide="arrow-right"
+                                class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1"></i>
+                        </a>
+                        <a href="#enquiry"
+                            class="inline-flex items-center gap-3 px-8 py-4 border border-white/40 hover:border-gold text-white hover:text-gold text-[11px] uppercase tracking-[0.24em] font-medium transition-all duration-300">
+                            <span>Get in Touch</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Slide Indicators & Scroll Cue -->
+                <div class="lg:col-span-4 flex lg:flex-col items-end justify-between gap-10">
+                    <div class="hero-reveal flex items-center gap-5">
+                        <button type="button"
+                            class="hero-dot group flex items-center gap-2 text-xs tracking-widest text-white"
+                            data-slide="0" aria-label="Slide 1">
+                            <span class="font-medium">01</span>
+                            <span class="dot-bar w-9 h-[2px] bg-gold transition-all duration-300"></span>
+                        </button>
+                        <button type="button"
+                            class="hero-dot group flex items-center gap-2 text-xs tracking-widest text-white/50 hover:text-white"
+                            data-slide="1" aria-label="Slide 2">
+                            <span class="font-medium">02</span>
+                            <span class="dot-bar w-4 h-[1px] bg-white/40 transition-all duration-300"></span>
+                        </button>
+                        <button type="button"
+                            class="hero-dot group flex items-center gap-2 text-xs tracking-widest text-white/50 hover:text-white"
+                            data-slide="2" aria-label="Slide 3">
+                            <span class="font-medium">03</span>
+                            <span class="dot-bar w-4 h-[1px] bg-white/40 transition-all duration-300"></span>
+                        </button>
+                    </div>
+
+                    <a href="#about"
+                        class="hidden lg:flex items-center gap-3 text-white/70 hover:text-gold transition-colors"
+                        aria-label="Scroll to About Section">
+                        <span class="text-[10px] uppercase tracking-[0.28em]">Scroll</span>
+                        <div class="w-[1px] h-12 bg-white/25 overflow-hidden relative">
+                            <div class="w-full h-1/2 bg-gold animate-scroll-line"></div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 3: ABOUT VINOD GROUP (Single-Viewport Editorial Fit)          -->
+    <!-- ===================================================================== -->
+    <section id="about" class="py-16 md:py-24 bg-white">
+        <div class="max-w-[1440px] mx-auto px-6 md:px-12">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+
+                <!-- Left Architectural Image -->
+                <div class="lg:col-span-6 relative gsap-about-img">
+                    <div class="relative overflow-hidden aspect-[4/3] max-h-[460px] w-full bg-offwhite">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=85"
+                            alt="Architectural landmark embodying Vinod Group's vision" loading="lazy"
+                            class="w-full h-full object-cover" />
+                    </div>
+                    <div class="absolute -bottom-5 right-4 md:right-8 bg-navy text-white px-7 py-6 shadow-2xl">
+                        <span class="block text-gold text-[10px] uppercase tracking-[0.28em] mb-1">Established</span>
+                        <span class="block   text-4xl font-medium tracking-tight leading-none">1997</span>
+                        <span class="block text-[11px] text-white/75 mt-1.5">Jodhpur, Rajasthan</span>
+                    </div>
+                </div>
+
+                <!-- Right Editorial Content -->
+                <div class="lg:col-span-6 gsap-about-text pt-4 lg:pt-0">
+                    <div class="flex items-center gap-3 mb-4">
+                        <span class="w-8 h-[1px] bg-gold"></span>
+                        <span class="text-gold text-[11px] uppercase tracking-[0.28em] font-semibold">About Vinod
+                            Group</span>
+                    </div>
+
+                    <h2 class="text-3xl md:text-4xl lg:text-[3.1rem] text-charcoal  mb-5 flex flex-col gap-2">
+                        <span> A Legacy Built on Trust.</span>
+                        <span class="italic text-navy font-normal">A Vision for Tomorrow.</span>
+                    </h2>
+
+                    <p class="text-charcoal/80 text-sm md:text-base leading-relaxed mb-4 font-light">
+                        Vinod Group of Companies, established in 1997 under the leadership of Mr. Vinod Singhvi and Mrs.
+                        Sunita Singhvi in Jodhpur, Rajasthan, has grown into a dynamic diversified business group.
+                    </p>
+
+                    <p class="text-charcoal/70 text-sm md:text-base leading-relaxed mb-8 font-light">
+                        With a firm foundation in capital markets, the group has expanded across real estate,
+                        hospitality, financial broking, and inclusive social welfare—guided by transparency and
+                        long-term value.
+                    </p>
+
+                    <button type="button" id="open-story-modal"
+                        class="group inline-flex items-center gap-3.5 text-[11px] uppercase tracking-[0.24em] font-semibold text-navy hover:text-gold transition-colors">
+                        <span>Read Our Story</span>
+                        <span
+                            class="w-10 h-10 rounded-full border border-navy/25 group-hover:border-gold flex items-center justify-center transition-colors">
+                            <i data-lucide="arrow-right"
+                                class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5"></i>
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===================================================================== -->
+    <!-- STICKY ARCHITECTURAL INTERLUDE (True Pin + Vertical Scroll Glide)     -->
+    <!-- ===================================================================== -->
+    <section class="sticky-interlude-wrap" aria-label="Architectural Vision Interlude">
+        <div class="sticky-interlude-media">
+            <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=2200&q=85"
+                alt="Luxury architectural horizon" loading="lazy" class="sticky-parallax-img" />
+            <div
+                class="absolute inset-0 bg-gradient-to-t from-charcoal/80 via-charcoal/35 to-charcoal/50 flex items-center justify-center text-center px-6">
+                <div class="interlude-quote max-w-3xl">
+                    <div class="flex items-center justify-center gap-3 mb-5">
+                        <span class="w-8 h-[1px] bg-gold"></span>
+                        <span class="text-gold text-[11px] uppercase tracking-[0.36em] font-medium">Our
+                            Philosophy</span>
+                        <span class="w-8 h-[1px] bg-gold"></span>
+                    </div>
+                    <p class="  text-4xl md:text-5xl lg:text-6xl text-white font-normal leading-tight tracking-wide">
+                        &ldquo;Your Trust Is Our Strength&rdquo;
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 4: OUR BUSINESSES (Sleek Compact Luxury Showcase)             -->
+    <!-- ===================================================================== -->
+    <section id="businesses" class="section-over-sticky py-24 md:py-32 bg-white overflow-hidden">
+        <div class="max-w-[1440px] mx-auto px-6 md:px-12">
+
+            <!-- Centered Editorial Heading -->
+            <div class="text-center max-w-2xl mx-auto mb-14 gsap-heading">
+                <span class="block text-gold text-[11px] uppercase tracking-[0.3em] font-semibold mb-3">Our
+                    Businesses</span>
+                <h2 class="  text-4xl md:text-5xl text-charcoal leading-[1.12] uppercase tracking-wide mb-4">
+                    Four Pillars of Excellence
+                </h2>
+                <p class="text-charcoal/70 text-sm md:text-base leading-relaxed font-light">
+                    Delivering enduring value across real estate, hospitality, capital markets, and social welfare.
+                </p>
+            </div>
+
+            <!-- Horizontal Showcase Track -->
+            <div class="overflow-hidden">
+                <div id="business-track" class="business-track gap-6 lg:gap-7">
+
+                    <!-- 1. Real Estate -->
+                    <article
+                        class="biz-slide-card editorial-card shrink-0 w-full md:w-[calc(50%-12px)] lg:w-[calc(33.333%-19px)] border border-softgrey bg-white flex flex-col">
+                        <div class="relative h-56 overflow-hidden bg-offwhite">
+                            <img src="https://www.vinodgroup.com/wp-content/uploads/2020/12/sidharth-aerial-view.jpg"
+                                alt="Vinod Infra Developers Ltd. Real Estate" loading="lazy"
+                                class="editorial-card-img w-full h-full object-cover" />
+                        </div>
+                        <div class="p-6 md:p-7 flex flex-col flex-1 justify-between">
+                            <div>
+                                <span
+                                    class="block text-[10px] uppercase tracking-[0.24em] text-gold font-semibold mb-1.5">01
+                                    · Real Estate</span>
+                                <h3 class="  text-2xl text-charcoal uppercase tracking-wide mb-2.5">
+                                    Vinod Infra Developers Ltd.
+                                </h3>
+                                <p class="text-charcoal/70 text-sm leading-relaxed font-light mb-6">
+                                    Tailored residential homes, commercial complexes, and hotels designed for modern
+                                    living and lasting value.
+                                </p>
+                            </div>
+                            <a href="#projects"
+                                class="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.22em] font-semibold text-navy hover:text-gold transition-colors w-fit">
+                                <span>Explore More</span>
+                                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 2. Hotels & Hospitality -->
+                    <article
+                        class="biz-slide-card editorial-card shrink-0 w-full md:w-[calc(50%-12px)] lg:w-[calc(33.333%-19px)] border border-softgrey bg-white flex flex-col">
+                        <div class="relative h-56 overflow-hidden bg-offwhite">
+                            <img src="https://www.vinodgroup.com/wp-content/uploads/2021/01/THE-GRAND-SIDDHARTH-HOTEL-4.jpg"
+                                alt="Siddharth Hotels and Hospitality" loading="lazy"
+                                class="editorial-card-img w-full h-full object-cover" />
+                        </div>
+                        <div class="p-6 md:p-7 flex flex-col flex-1 justify-between">
+                            <div>
+                                <span
+                                    class="block text-[10px] uppercase tracking-[0.24em] text-gold font-semibold mb-1.5">02
+                                    · Hotels &amp; Hospitality</span>
+                                <h3 class="  text-2xl text-charcoal uppercase tracking-wide mb-2.5">
+                                    Siddharth Hotels
+                                </h3>
+                                <p class="text-charcoal/70 text-sm leading-relaxed font-light mb-6">
+                                    Refined hospitality destinations including The Grand Siddharth Hotel, Siddharth
+                                    International, and Siddharth Heritage.
+                                </p>
+                            </div>
+                            <a href="#projects"
+                                class="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.22em] font-semibold text-navy hover:text-gold transition-colors w-fit">
+                                <span>Explore More</span>
+                                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 3. Shares & Commodities -->
+                    <article
+                        class="biz-slide-card editorial-card shrink-0 w-full md:w-[calc(50%-12px)] lg:w-[calc(33.333%-19px)] border border-softgrey bg-white flex flex-col">
+                        <div class="relative h-56 overflow-hidden bg-offwhite">
+                            <img src="https://images.unsplash.com/photo-1554469384-e58fac16e23a?auto=format&fit=crop&w=1400&q=85"
+                                alt="Vinod Shares Limited Financial Services" loading="lazy"
+                                class="editorial-card-img w-full h-full object-cover" />
+                        </div>
+                        <div class="p-6 md:p-7 flex flex-col flex-1 justify-between">
+                            <div>
+                                <span
+                                    class="block text-[10px] uppercase tracking-[0.24em] text-gold font-semibold mb-1.5">03
+                                    · Shares &amp; Commodities</span>
+                                <h3 class="  text-2xl text-charcoal uppercase tracking-wide mb-2.5">
+                                    Vinod Shares Limited
+                                </h3>
+                                <p class="text-charcoal/70 text-sm leading-relaxed font-light mb-6">
+                                    Equity and Commodity broking backed by membership with the National Stock Exchange
+                                    (NSE) and NCDEX.
+                                </p>
+                            </div>
+                            <a href="#enquiry"
+                                class="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.22em] font-semibold text-navy hover:text-gold transition-colors w-fit">
+                                <span>Explore More</span>
+                                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 4. Social Services -->
+                    <article
+                        class="biz-slide-card editorial-card shrink-0 w-full md:w-[calc(50%-12px)] lg:w-[calc(33.333%-19px)] border border-softgrey bg-white flex flex-col">
+                        <div class="relative h-56 overflow-hidden bg-offwhite">
+                            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1400&q=85"
+                                alt="Siddharth Social Services Community Education" loading="lazy"
+                                class="editorial-card-img w-full h-full object-cover" />
+                        </div>
+                        <div class="p-6 md:p-7 flex flex-col flex-1 justify-between">
+                            <div>
+                                <span
+                                    class="block text-[10px] uppercase tracking-[0.24em] text-gold font-semibold mb-1.5">04
+                                    · Social Services</span>
+                                <h3 class="  text-2xl text-charcoal uppercase tracking-wide mb-2.5">
+                                    Siddharth Social Services
+                                </h3>
+                                <p class="text-charcoal/70 text-sm leading-relaxed font-light mb-6">
+                                    A registered nonprofit trust dedicated to inclusive charity and skill empowerment
+                                    for over 25,000 students.
+                                </p>
+                            </div>
+                            <a href="#social-responsibility"
+                                class="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.22em] font-semibold text-navy hover:text-gold transition-colors w-fit">
+                                <span>Explore More</span>
+                                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+
+            <!-- Carousel Progress Bar & Thin Arrows -->
+            <div class="mt-10 flex items-center justify-between gap-8">
+                <div class="flex-1 max-w-md h-[2px] bg-softgrey overflow-hidden">
+                    <div id="biz-progress" class="h-full bg-charcoal transition-all duration-500" style="width: 50%;">
+                    </div>
+                </div>
+                <div class="flex items-center gap-4">
+                    <button id="biz-prev" type="button"
+                        class="p-2 text-charcoal hover:text-gold disabled:opacity-30 transition-colors"
+                        aria-label="Previous Business">
+                        <i data-lucide="arrow-left" class="w-5 h-5"></i>
+                    </button>
+                    <button id="biz-next" type="button"
+                        class="p-2 text-charcoal hover:text-gold disabled:opacity-30 transition-colors"
+                        aria-label="Next Business">
+                        <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 5: WHY CHOOSE VINOD GROUP (OMNIYAT-Inspired Values Grid)      -->
+    <!-- ===================================================================== -->
+    <section id="why-choose" class="py-24 md:py-36 bg-offwhite border-y border-softgrey">
+        <div class="max-w-[1440px] mx-auto px-6 md:px-12">
+
+            <div class="text-center max-w-2xl mx-auto mb-20 gsap-heading">
+                <span class="block text-gold text-[11px] uppercase tracking-[0.3em] font-semibold mb-3">Why Choose
+                    Us</span>
+                <h2 class="  text-4xl md:text-5xl text-charcoal uppercase tracking-wide">
+                    Our Core Values
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-6">
+                <div class="value-card bg-white p-8 border border-softgrey">
+                    <h3 class="  text-3xl text-gold mb-4 pb-4 border-b border-softgrey">Legacy</h3>
+                    <p class="text-charcoal/75 text-sm leading-relaxed font-light">
+                        Established in 1997 in Jodhpur, built on strong moral values and enduring industry trust.
+                    </p>
+                </div>
+
+                <div class="value-card bg-white p-8 border border-softgrey">
+                    <h3 class="  text-3xl text-gold mb-4 pb-4 border-b border-softgrey">Diversity</h3>
+                    <p class="text-charcoal/75 text-sm leading-relaxed font-light">
+                        Multiple business verticals spanning real estate, hospitality, capital markets, and social care.
+                    </p>
+                </div>
+
+                <div class="value-card bg-white p-8 border border-softgrey">
+                    <h3 class="  text-3xl text-gold mb-4 pb-4 border-b border-softgrey">Quality</h3>
+                    <p class="text-charcoal/75 text-sm leading-relaxed font-light">
+                        Thoughtfully planned spaces and attentive execution that define every residential and hotel
+                        project.
+                    </p>
+                </div>
+
+                <div class="value-card bg-white p-8 border border-softgrey">
+                    <h3 class="  text-3xl text-gold mb-4 pb-4 border-b border-softgrey">Client-First</h3>
+                    <p class="text-charcoal/75 text-sm leading-relaxed font-light">
+                        Transparent, prudent systems designed to help clients pursue and achieve their aspirations.
+                    </p>
+                </div>
+
+                <div class="value-card bg-white p-8 border border-softgrey md:col-span-2 lg:col-span-1">
+                    <h3 class="  text-3xl text-gold mb-4 pb-4 border-b border-softgrey">Vision</h3>
+                    <p class="text-charcoal/75 text-sm leading-relaxed font-light">
+                        Fostering synergy that drives long-term growth for partners, clients, and society alike.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 6: FEATURED PROJECTS (Full-Screen Intro + Horizontal Snap)    -->
+    <!-- ===================================================================== -->
+    <section id="projects" class="bg-white overflow-hidden">
+        <div id="projects-stage" class="lg:h-screen flex flex-col justify-between py-16 lg:py-12">
+
+            <!-- Top Minimal Status Bar -->
+            <div class="max-w-[1440px] mx-auto px-6 md:px-12 w-full flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <span class="w-8 h-[1px] bg-gold"></span>
+                    <span class="text-gold text-[11px] uppercase tracking-[0.3em] font-semibold">Featured
+                        Projects</span>
+                </div>
+                <div class="flex items-center gap-6">
+                    <div class="hidden lg:flex items-baseline gap-1.5   text-xl text-charcoal">
+                        <span id="project-counter" class="text-gold font-semibold">INTRO</span>
+                        <span class="text-charcoal/35 text-sm">/ 03</span>
+                    </div>
+                    <a href="#enquiry"
+                        class="inline-flex items-center gap-2.5 px-5 py-2.5 border border-navy text-navy hover:bg-navy hover:text-white text-[10px] uppercase tracking-[0.22em] font-semibold transition-all duration-300">
+                        <span>View All Projects</span>
+                        <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Full-Width Horizontal Scroll Viewport (No Half-Cut Cards) -->
+            <div id="projects-h-viewport" class="projects-h-viewport my-auto py-8 lg:py-0">
+                <div id="projects-h-track" class="projects-h-track">
+
+                    <!-- Panel 0: Modern Editorial Intro Slide -->
+                    <div class="project-h-panel flex items-center justify-center px-6 md:px-12">
+                        <div class="max-w-4xl mx-auto text-center py-10 lg:py-16">
+                            <span
+                                class="project-intro-anim inline-block text-gold text-[11px] uppercase tracking-[0.38em] font-semibold mb-6">
+                                Vinod Infra Developers &amp; Siddharth Hotels
+                            </span>
+                            <h2
+                                class="project-intro-anim   text-5xl sm:text-6xl md:text-7xl lg:text-[5.5rem] text-charcoal font-normal leading-[1.05] tracking-tight mb-7">
+                                Architectural<br />
+                                <span class="italic text-navy font-light">Landmarks</span>
+                            </h2>
+                            <p
+                                class="project-intro-anim text-charcoal/70 text-base md:text-lg max-w-xl mx-auto leading-relaxed font-light mb-10">
+                                Thoughtfully planned residential communities and upcoming hospitality destinations
+                                crafted in Jodhpur with enduring quality.
+                            </p>
+                            <div
+                                class="project-intro-anim inline-flex items-center gap-3 text-[11px] uppercase tracking-[0.28em] text-navy font-semibold">
+                                <span>Scroll to Explore Projects</span>
+                                <i data-lucide="arrow-right" class="w-4 h-4 text-gold"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Panel 1: Siddharth Avenue -->
+                    <article class="project-h-panel flex items-center px-6 md:px-12">
+                        <div class="max-w-[1320px] mx-auto w-full grid lg:grid-cols-12 gap-8 lg:gap-14 items-center">
+                            <div
+                                class="lg:col-span-7 relative h-[260px] sm:h-[340px] lg:h-[460px] overflow-hidden bg-offwhite">
+                                <img src="https://www.vinodgroup.com/wp-content/uploads/2023/12/Picture1.jpg"
+                                    alt="Siddharth Avenue Residential Project in Jodhpur"
+                                    class="h-panel-img w-full h-full object-cover" />
+                            </div>
+                            <div class="lg:col-span-5 h-panel-content">
+                                <div class="h-panel-text flex flex-wrap items-center gap-3 mb-4">
+                                    <span class="text-[11px] uppercase tracking-[0.24em] text-gold font-semibold">01 ·
+                                        Residential</span>
+                                    <span class="w-1 h-1 rounded-full bg-charcoal/30"></span>
+                                    <span
+                                        class="px-3 py-1 bg-offwhite text-[10px] uppercase tracking-[0.18em] font-semibold text-navy border border-softgrey">Completed
+                                        &amp; Sold Out</span>
+                                </div>
+                                <h3 class="h-panel-text   text-3xl md:text-5xl text-charcoal mb-5">Siddharth
+                                    Avenue</h3>
+                                <p
+                                    class="h-panel-text text-charcoal/75 text-sm md:text-base leading-relaxed font-light mb-8">
+                                    2BHK and 3BHK residences in Jodhpur crafted for modern family living—featuring a
+                                    swimming pool, gymnasium, AC event halls, landscaped gardens, and 24/7 reserved
+                                    parking.
+                                </p>
+                                <button type="button"
+                                    class="h-panel-text open-project-modal inline-flex items-center gap-3 px-7 py-3.5 bg-navy hover:bg-gold text-white text-[11px] uppercase tracking-[0.22em] font-semibold transition-colors w-fit"
+                                    data-project="avenue">
+                                    <span>Explore Project</span>
+                                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Panel 2: Siddharth Residency -->
+                    <article class="project-h-panel flex items-center px-6 md:px-12">
+                        <div class="max-w-[1320px] mx-auto w-full grid lg:grid-cols-12 gap-8 lg:gap-14 items-center">
+                            <div
+                                class="lg:col-span-7 relative h-[260px] sm:h-[340px] lg:h-[460px] overflow-hidden bg-offwhite">
+                                <img src="https://www.vinodgroup.com/wp-content/uploads/2020/12/Siddharth-Residency_Entire-Building-1-min__1608099849_171.79.177.55.jpg"
+                                    alt="Siddharth Residency Entire Building View"
+                                    class="h-panel-img w-full h-full object-cover" />
+                            </div>
+                            <div class="lg:col-span-5 h-panel-content">
+                                <div class="h-panel-text flex flex-wrap items-center gap-3 mb-4">
+                                    <span class="text-[11px] uppercase tracking-[0.24em] text-gold font-semibold">02 ·
+                                        Residential</span>
+                                    <span class="w-1 h-1 rounded-full bg-charcoal/30"></span>
+                                    <span
+                                        class="px-3 py-1 bg-offwhite text-[10px] uppercase tracking-[0.18em] font-semibold text-navy border border-softgrey">Completed
+                                        &amp; Entirely Reserved</span>
+                                </div>
+                                <h3 class="h-panel-text   text-3xl md:text-5xl text-charcoal mb-5">Siddharth
+                                    Residency</h3>
+                                <p
+                                    class="h-panel-text text-charcoal/75 text-sm md:text-base leading-relaxed font-light mb-8">
+                                    Redefining modern living in Jodhpur with 2BHK and 3BHK apartments offering a pool,
+                                    gym, AC party hall, lush garden, walking track, 24x7 security, and automated Otis
+                                    lifts.
+                                </p>
+                                <button type="button"
+                                    class="h-panel-text open-project-modal inline-flex items-center gap-3 px-7 py-3.5 bg-navy hover:bg-gold text-white text-[11px] uppercase tracking-[0.22em] font-semibold transition-colors w-fit"
+                                    data-project="residency">
+                                    <span>Explore Project</span>
+                                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Panel 3: The Grand Siddharth Hotel -->
+                    <article class="project-h-panel flex items-center px-6 md:px-12">
+                        <div class="max-w-[1320px] mx-auto w-full grid lg:grid-cols-12 gap-8 lg:gap-14 items-center">
+                            <div
+                                class="lg:col-span-7 relative h-[260px] sm:h-[340px] lg:h-[460px] overflow-hidden bg-offwhite">
+                                <img src="https://www.vinodgroup.com/wp-content/uploads/2021/01/THE-GRAND-SIDDHARTH-HOTEL-1.jpg"
+                                    alt="The Grand Siddharth Hotel" class="h-panel-img w-full h-full object-cover" />
+                            </div>
+                            <div class="lg:col-span-5 h-panel-content">
+                                <div class="h-panel-text flex flex-wrap items-center gap-3 mb-4">
+                                    <span class="text-[11px] uppercase tracking-[0.24em] text-gold font-semibold">03 ·
+                                        Hospitality</span>
+                                    <span class="w-1 h-1 rounded-full bg-charcoal/30"></span>
+                                    <span
+                                        class="px-3 py-1 bg-gold/15 text-[10px] uppercase tracking-[0.18em] font-semibold text-charcoal">Coming
+                                        Soon</span>
+                                </div>
+                                <h3 class="h-panel-text   text-3xl md:text-5xl text-charcoal mb-5">The Grand
+                                    Siddharth Hotel</h3>
+                                <p
+                                    class="h-panel-text text-charcoal/75 text-sm md:text-base leading-relaxed font-light mb-8">
+                                    An upcoming hospitality landmark featuring 90 rooms, a stylish bar and restaurant,
+                                    three banquet halls spanning 2,500 sq. ft. each, and a serene landscaped garden.
+                                </p>
+                                <button type="button"
+                                    class="h-panel-text open-project-modal inline-flex items-center gap-3 px-7 py-3.5 bg-navy hover:bg-gold text-white text-[11px] uppercase tracking-[0.22em] font-semibold transition-colors w-fit"
+                                    data-project="grand">
+                                    <span>Explore Project</span>
+                                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+
+            <!-- Minimal Natural Scroll Progress Hairline -->
+            <div class="max-w-[1440px] mx-auto px-6 md:px-12 w-full">
+                <div class="w-full h-[1px] bg-softgrey overflow-hidden">
+                    <div id="projects-progress-bar" class="h-full w-full bg-gold origin-left"
+                        style="transform: scaleX(0);"></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 7: CHAIRMAN'S MESSAGE                                         -->
+    <!-- ===================================================================== -->
+    <section id="leadership" class="py-28 md:py-36 bg-offwhite">
+        <div class="max-w-[1440px] mx-auto px-6 md:px-12">
+
+            <div class="text-center max-w-2xl mx-auto mb-16 gsap-heading">
+                <span
+                    class="block text-gold text-[11px] uppercase tracking-[0.3em] font-semibold mb-3">Leadership</span>
+                <h2 class="  text-4xl md:text-5xl text-charcoal leading-[1.12] uppercase tracking-wide">
+                    Chairman's Desk
+                </h2>
+            </div>
+
+            <div
+                class="bg-white border border-softgrey grid lg:grid-cols-12 items-stretch overflow-hidden gsap-chairman">
+                <div class="lg:col-span-5 relative bg-charcoal min-h-[380px] lg:min-h-[520px] overflow-hidden">
+                    <img src="https://www.vinodgroup.com/wp-content/uploads/2023/12/PHOTO-2023-12-10-17-13-12-1-300x345.jpg"
+                        alt="Mr. Vinod Singhvi, Chairman & Managing Director of Vinod Group" loading="lazy"
+                        class="w-full h-full object-cover object-top" />
+                </div>
+
+                <div class="lg:col-span-7 p-8 sm:p-12 lg:p-16 flex flex-col justify-center">
+                    <h3 class="  text-3xl md:text-4xl text-charcoal mb-1.5">Mr. Vinod Singhvi</h3>
+                    <p class="text-gold text-xs uppercase tracking-[0.22em] font-semibold mb-8">
+                        Founder, Chairman &amp; Managing Director
+                    </p>
+
+                    <div class="space-y-5 text-charcoal/80 text-base leading-relaxed font-light mb-10">
+                        <p>
+                            Established in 1997 by Mr. Vinod Singhvi, Vinod Group of Companies has grown from a small
+                            broking unit into a well-diversified financial services and real estate conglomerate
+                            prioritizing a customer-first attitude and ethical practices.
+                        </p>
+                        <p>
+                            With over 19 years of expertise in the Indian Capital Market, Mr. Singhvi also holds
+                            directorship in Vinod Infra Developers Limited, Vinod Commodities Limited, and Vinod Venture
+                            Private Limited.
+                        </p>
+                    </div>
+
+                    <div>
+                        <button type="button" id="open-chairman-modal"
+                            class="inline-flex items-center gap-3 px-7 py-3.5 bg-navy hover:bg-gold text-white text-[11px] uppercase tracking-[0.22em] font-semibold transition-colors duration-300">
+                            <span>Read Full Message</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 8: GROUP AT A GLANCE / ACHIEVEMENTS                           -->
+    <!-- ===================================================================== -->
+    <section id="glance" class="py-24 md:py-32 bg-navy text-white">
+        <div class="max-w-[1440px] mx-auto px-6 md:px-12">
+            <div
+                class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16 border-b border-white/15 pb-8">
+                <div>
+                    <span class="block text-gold text-[11px] uppercase tracking-[0.28em] font-semibold mb-3">Group at a
+                        Glance</span>
+                    <h2 class="  text-3xl md:text-5xl text-white">Verified Milestones</h2>
+                </div>
+                <p class="text-white/70 text-sm max-w-md font-light">
+                    Key milestones reflecting our journey since 1997 across Jodhpur's real estate, capital markets,
+                    hospitality, and community welfare.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
+                <div class="border-l border-gold/40 pl-6">
+                    <div class="  text-4xl md:text-6xl text-white font-medium mb-2">
+                        <span class="stat-counter" data-target="1997" data-no-comma="true">1997</span>
+                    </div>
+                    <p class="text-gold text-[11px] uppercase tracking-[0.22em] font-semibold mb-1">Year Established</p>
+                    <p class="text-white/65 text-xs">Founded in Jodhpur, Rajasthan</p>
+                </div>
+
+                <div class="border-l border-gold/40 pl-6">
+                    <div class="  text-4xl md:text-6xl text-white font-medium mb-2">
+                        <span class="stat-counter" data-target="4">4</span>
+                    </div>
+                    <p class="text-gold text-[11px] uppercase tracking-[0.22em] font-semibold mb-1">Business Verticals
+                    </p>
+                    <p class="text-white/65 text-xs">Real Estate, Hotels, Finance &amp; Social</p>
+                </div>
+
+                <div class="border-l border-gold/40 pl-6">
+                    <div class="  text-4xl md:text-6xl text-white font-medium mb-2">
+                        <span class="stat-counter" data-target="19">19</span>+
+                    </div>
+                    <p class="text-gold text-[11px] uppercase tracking-[0.22em] font-semibold mb-1">Years Market
+                        Expertise</p>
+                    <p class="text-white/65 text-xs">Indian Capital Market Leadership</p>
+                </div>
+
+                <div class="border-l border-gold/40 pl-6">
+                    <div class="  text-4xl md:text-6xl text-white font-medium mb-2">
+                        <span class="stat-counter" data-target="25000">25,000</span>+
+                    </div>
+                    <p class="text-gold text-[11px] uppercase tracking-[0.22em] font-semibold mb-1">Students Empowered
+                    </p>
+                    <p class="text-white/65 text-xs">Via Siddharth Social Services</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 9: SOCIAL RESPONSIBILITY                                      -->
+    <!-- ===================================================================== -->
+
+    <!-- <section id="social-responsibility" class="py-28 md:py-36 bg-white">
+        <div class="max-w-[1440px] mx-auto px-6 md:px-12">
+            <div class="grid lg:grid-cols-12 gap-14 lg:gap-20 items-center">
+
+                <div class="lg:col-span-6 gsap-heading">
+                    <div class="flex items-center gap-3 mb-5">
+                        <span class="w-8 h-[1px] bg-gold"></span>
+                        <span class="text-gold text-[11px] uppercase tracking-[0.28em] font-semibold">Social
+                            Responsibility</span>
+                    </div>
+                    <h2 class="  text-4xl md:text-5xl text-charcoal leading-[1.12] mb-5">
+                        Siddharth Social Services
+                    </h2>
+                    <p class="text-xs uppercase tracking-[0.18em] text-navy font-semibold mb-6">
+                        Mohanlal Sugankanwar Charitable Trust (Regd. under Indian Charitable Trust Act 1882)
+                    </p>
+                    <p class="text-charcoal/80 text-base leading-relaxed font-light mb-5">
+                        Committed to direct and inclusive charity without discrimination based on religion, caste, or
+                        creed, the Trust provides immediate support and empowerment to individuals facing economic
+                        hardships.
+                    </p>
+                    <p class="text-charcoal/75 text-base leading-relaxed font-light mb-9">
+                        Funded by Vinod Group of Companies, Siddharth Social Service has enrolled over 25,000 students
+                        in affordable skill development courses including English Speaking, Personality Development,
+                        Tally, and Typing.
+                    </p>
+
+                    <a href="#enquiry"
+                        class="inline-flex items-center gap-3 px-7 py-3.5 bg-navy hover:bg-gold text-white text-[11px] uppercase tracking-[0.22em] font-semibold transition-colors duration-300">
+                        <span>Know More</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+
+                <div class="lg:col-span-6 grid grid-cols-2 gap-4 md:gap-6">
+                    <div class="col-span-2 overflow-hidden aspect-[16/9] bg-offwhite">
+                        <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1400&q=85"
+                            alt="Skill development and education programs" loading="lazy"
+                            class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+                    </div>
+                    <div class="overflow-hidden aspect-square bg-offwhite">
+                        <img src="https://images.unsplash.com/photo-1531545514256-b1400bc00f31?auto=format&fit=crop&w=900&q=85"
+                            alt="Inclusive community empowerment" loading="lazy"
+                            class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+                    </div>
+                    <div class="overflow-hidden aspect-square bg-offwhite">
+                        <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=900&q=85"
+                            alt="Youth learning and career readiness" loading="lazy"
+                            class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section> -->
+
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 10: REQUEST A CALL BACK                                       -->
+    <!-- ===================================================================== -->
+    <section id="enquiry" class="py-28 md:py-36 bg-offwhite">
+        <div class="max-w-[1440px] mx-auto px-6 md:px-12">
+            <div class="bg-white border border-softgrey grid lg:grid-cols-12 overflow-hidden">
+
+                <div class="lg:col-span-5 relative min-h-[340px] bg-navy overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85"
+                        alt="Luxury architectural interior" loading="lazy"
+                        class="w-full h-full object-cover opacity-80" />
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-navy/95 via-navy/50 to-navy/30 p-8 md:p-12 flex flex-col justify-end text-white">
+                        <span class="text-gold text-[11px] uppercase tracking-[0.28em] font-semibold mb-3">Request a
+                            Call Back</span>
+                        <h2 class="  text-3xl md:text-4xl leading-tight mb-4">
+                            Let's Build Something Meaningful Together.
+                        </h2>
+                        <p class="text-white/80 text-sm leading-relaxed font-light">
+                            Connect with Vinod Group to explore opportunities, services and business enquiries.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 p-8 sm:p-12 lg:p-14">
+                    <form id="enquiry-form" novalidate class="space-y-6">
+                        <div class="grid sm:grid-cols-2 gap-6">
+                            <div>
+                                <label for="full-name"
+                                    class="block text-[11px] uppercase tracking-[0.2em] text-charcoal/70 font-semibold mb-2">Full
+                                    Name *</label>
+                                <input type="text" id="full-name" name="fullName" required
+                                    placeholder="Enter your full name"
+                                    class="w-full px-4 py-3.5 bg-offwhite border border-softgrey focus:border-gold focus:bg-white focus:outline-none text-sm transition-colors" />
+                            </div>
+                            <div>
+                                <label for="email"
+                                    class="block text-[11px] uppercase tracking-[0.2em] text-charcoal/70 font-semibold mb-2">Email
+                                    Address *</label>
+                                <input type="email" id="email" name="email" required placeholder="name@example.com"
+                                    class="w-full px-4 py-3.5 bg-offwhite border border-softgrey focus:border-gold focus:bg-white focus:outline-none text-sm transition-colors" />
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-6">
+                            <div>
+                                <label for="phone"
+                                    class="block text-[11px] uppercase tracking-[0.2em] text-charcoal/70 font-semibold mb-2">Phone
+                                    Number *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="+91 98XXX XXXXX"
+                                    class="w-full px-4 py-3.5 bg-offwhite border border-softgrey focus:border-gold focus:bg-white focus:outline-none text-sm transition-colors" />
+                            </div>
+                            <div>
+                                <label for="interest"
+                                    class="block text-[11px] uppercase tracking-[0.2em] text-charcoal/70 font-semibold mb-2">Interested
+                                    In *</label>
+                                <select id="interest" name="interest" required
+                                    class="w-full px-4 py-3.5 bg-offwhite border border-softgrey focus:border-gold focus:bg-white focus:outline-none text-sm transition-colors">
+                                    <option value="">Select a vertical</option>
+                                    <option value="Real Estate">Real Estate</option>
+                                    <option value="Hotels & Hospitality">Hotels &amp; Hospitality</option>
+                                    <option value="Shares & Commodities">Shares &amp; Commodities</option>
+                                    <option value="Social Services">Social Services</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="message"
+                                class="block text-[11px] uppercase tracking-[0.2em] text-charcoal/70 font-semibold mb-2">Message
+                                *</label>
+                            <textarea id="message" name="message" rows="4" required
+                                placeholder="Tell us about your enquiry..."
+                                class="w-full px-4 py-3.5 bg-offwhite border border-softgrey focus:border-gold focus:bg-white focus:outline-none text-sm transition-colors resize-none"></textarea>
+                        </div>
+
+                        <div id="form-feedback" class="hidden p-4 text-sm" role="status" aria-live="polite"></div>
+
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
+                            <button type="submit"
+                                class="inline-flex items-center justify-center gap-3 px-8 py-4 bg-navy hover:bg-gold text-white text-[11px] uppercase tracking-[0.22em] font-semibold transition-colors duration-300">
+                                <span>Submit Enquiry</span>
+                                <i data-lucide="send" class="w-4 h-4"></i>
+                            </button>
+                            <span class="text-[11px] text-charcoal/55">Frontend prototype · Direct: +91 95294
+                                00400</span>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 11: FREQUENTLY ASKED QUESTIONS (FAQ)                          -->
+    <!-- ===================================================================== -->
+    <section id="faq" class="py-28 md:py-36 bg-white">
+        <div class="max-w-[1000px] mx-auto px-6 md:px-12">
+            <div class="text-center mb-16 gsap-heading">
+                <span
+                    class="block text-gold text-[11px] uppercase tracking-[0.28em] font-semibold mb-3">Information</span>
+                <h2 class="  text-4xl md:text-5xl text-charcoal">Frequently Asked Questions</h2>
+            </div>
+
+            <div class="divide-y divide-softgrey border-t border-b border-softgrey" id="faq-accordion">
+
+                <div class="faq-item open">
+                    <button type="button"
+                        class="faq-trigger w-full py-6 flex items-center justify-between gap-6 text-left group"
+                        aria-expanded="true">
+                        <span class="  text-xl md:text-2xl text-charcoal group-hover:text-navy transition-colors">1.
+                            When was Vinod Group established?</span>
+                        <span
+                            class="faq-icon w-8 h-8 border border-softgrey flex items-center justify-center shrink-0 text-navy">
+                            <i data-lucide="minus" class="w-4 h-4"></i>
+                        </span>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <p class="pb-6 text-charcoal/75 text-sm md:text-base leading-relaxed font-light">
+                                Vinod Group of Companies was established in 1997 in Jodhpur, Rajasthan, under the
+                                leadership of Mr. Vinod Singhvi and Mrs. Sunita Singhvi.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button"
+                        class="faq-trigger w-full py-6 flex items-center justify-between gap-6 text-left group"
+                        aria-expanded="false">
+                        <span class="  text-xl md:text-2xl text-charcoal group-hover:text-navy transition-colors">2.
+                            What businesses operate under Vinod Group?</span>
+                        <span
+                            class="faq-icon w-8 h-8 border border-softgrey flex items-center justify-center shrink-0 text-navy">
+                            <i data-lucide="plus" class="w-4 h-4"></i>
+                        </span>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <p class="pb-6 text-charcoal/75 text-sm md:text-base leading-relaxed font-light">
+                                Vinod Group operates across Real Estate (Vinod Infra Developers Ltd.), Hotels &amp;
+                                Hospitality (Siddharth Hotels), Shares &amp; Commodities (Vinod Shares Limited &amp;
+                                Vinod Commodities Limited), and Social Services (Siddharth Social Services).
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button"
+                        class="faq-trigger w-full py-6 flex items-center justify-between gap-6 text-left group"
+                        aria-expanded="false">
+                        <span class="  text-xl md:text-2xl text-charcoal group-hover:text-navy transition-colors">3.
+                            What types of real estate projects does Vinod Group develop?</span>
+                        <span
+                            class="faq-icon w-8 h-8 border border-softgrey flex items-center justify-center shrink-0 text-navy">
+                            <i data-lucide="plus" class="w-4 h-4"></i>
+                        </span>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <p class="pb-6 text-charcoal/75 text-sm md:text-base leading-relaxed font-light">
+                                Through Vinod Infra Developers Ltd., the group develops residential flats (including
+                                2BHK and 3BHK apartments like Siddharth Avenue and Siddharth Residency), commercial
+                                complexes (such as VS Mall), and hospitality properties.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button"
+                        class="faq-trigger w-full py-6 flex items-center justify-between gap-6 text-left group"
+                        aria-expanded="false">
+                        <span class="  text-xl md:text-2xl text-charcoal group-hover:text-navy transition-colors">4.
+                            Which hotels are associated with Vinod Group?</span>
+                        <span
+                            class="faq-icon w-8 h-8 border border-softgrey flex items-center justify-center shrink-0 text-navy">
+                            <i data-lucide="plus" class="w-4 h-4"></i>
+                        </span>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <p class="pb-6 text-charcoal/75 text-sm md:text-base leading-relaxed font-light">
+                                Hospitality properties associated with the group include The Grand Siddharth Hotel
+                                (upcoming 90-room property), Hotel Siddharth International, Hotel Siddharth Express, and
+                                Siddharth Heritage.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button"
+                        class="faq-trigger w-full py-6 flex items-center justify-between gap-6 text-left group"
+                        aria-expanded="false">
+                        <span class="  text-xl md:text-2xl text-charcoal group-hover:text-navy transition-colors">5.
+                            How can I enquire about a property or project?</span>
+                        <span
+                            class="faq-icon w-8 h-8 border border-softgrey flex items-center justify-center shrink-0 text-navy">
+                            <i data-lucide="plus" class="w-4 h-4"></i>
+                        </span>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <p class="pb-6 text-charcoal/75 text-sm md:text-base leading-relaxed font-light">
+                                You can submit your details using the <a href="#enquiry"
+                                    class="text-navy underline hover:text-gold">Request a Call Back</a> form above, or
+                                reach our advisers directly at +91 95294 00400 or 0291-3514700.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button"
+                        class="faq-trigger w-full py-6 flex items-center justify-between gap-6 text-left group"
+                        aria-expanded="false">
+                        <span class="  text-xl md:text-2xl text-charcoal group-hover:text-navy transition-colors">6.
+                            How can I contact Vinod Group?</span>
+                        <span
+                            class="faq-icon w-8 h-8 border border-softgrey flex items-center justify-center shrink-0 text-navy">
+                            <i data-lucide="plus" class="w-4 h-4"></i>
+                        </span>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <p class="pb-6 text-charcoal/75 text-sm md:text-base leading-relaxed font-light">
+                                Our office is located at 401, Vinod Tower, L.I.G.H., Kamla Nehru Nagar / Chopasni
+                                Housing Board, Jodhpur, Rajasthan. Email us at info@vinodgroup.com or call +91 95294
+                                00400 (Mon–Sat, 9:00 AM – 6:00 PM).
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button"
+                        class="faq-trigger w-full py-6 flex items-center justify-between gap-6 text-left group"
+                        aria-expanded="false">
+                        <span class="  text-xl md:text-2xl text-charcoal group-hover:text-navy transition-colors">7.
+                            What is Siddharth Social Services?</span>
+                        <span
+                            class="faq-icon w-8 h-8 border border-softgrey flex items-center justify-center shrink-0 text-navy">
+                            <i data-lucide="plus" class="w-4 h-4"></i>
+                        </span>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <p class="pb-6 text-charcoal/75 text-sm md:text-base leading-relaxed font-light">
+                                Siddharth Social Services (Mohanlal Sugankanwar Charitable Trust) is a registered
+                                nonprofit organization under the Indian Charitable Trust Act 1882, funded by Vinod Group
+                                to provide direct charity and affordable skill development courses to over 25,000
+                                students.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 12: CONTACT / VISIT US                                        -->
+    <!-- ===================================================================== -->
+    <section id="contact" class="py-28 md:py-36 bg-offwhite border-t border-softgrey">
+        <div class="max-w-[1440px] mx-auto px-6 md:px-12">
+            <div class="grid lg:grid-cols-12 gap-12 items-stretch">
+
+                <div class="lg:col-span-5 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-5">
+                            <span class="w-8 h-[1px] bg-gold"></span>
+                            <span class="text-gold text-[11px] uppercase tracking-[0.28em] font-semibold">Visit
+                                Us</span>
+                        </div>
+                        <h2 class="  text-4xl md:text-5xl text-charcoal mb-10">Corporate Office</h2>
+
+                        <div class="space-y-6 text-charcoal/80">
+                            <div class="flex items-start gap-4">
+                                <i data-lucide="map-pin" class="w-5 h-5 text-gold shrink-0 mt-1"></i>
+                                <div>
+                                    <span
+                                        class="block text-[11px] uppercase tracking-[0.2em] text-charcoal/55 font-semibold mb-1">Registered
+                                        Office</span>
+                                    <p class="text-sm md:text-base leading-relaxed">
+                                        "Vinod Tower", 401, L.I.G.H., Kamla Nehru Nagar / Chopasni Housing Board,
+                                        Jodhpur, Rajasthan 342003 / 342008, India
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <i data-lucide="phone" class="w-5 h-5 text-gold shrink-0 mt-1"></i>
+                                <div>
+                                    <span
+                                        class="block text-[11px] uppercase tracking-[0.2em] text-charcoal/55 font-semibold mb-1">Phone</span>
+                                    <p class="text-sm md:text-base">
+                                        <a href="tel:+919529400400" class="hover:text-navy transition-colors">+91 95294
+                                            00400</a> ·
+                                        <a href="tel:02913514700"
+                                            class="hover:text-navy transition-colors">0291-3514700</a>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <i data-lucide="mail" class="w-5 h-5 text-gold shrink-0 mt-1"></i>
+                                <div>
+                                    <span
+                                        class="block text-[11px] uppercase tracking-[0.2em] text-charcoal/55 font-semibold mb-1">Email</span>
+                                    <a href="mailto:info@vinodgroup.com"
+                                        class="text-sm md:text-base hover:text-navy transition-colors">info@vinodgroup.com</a>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <i data-lucide="clock" class="w-5 h-5 text-gold shrink-0 mt-1"></i>
+                                <div>
+                                    <span
+                                        class="block text-[11px] uppercase tracking-[0.2em] text-charcoal/55 font-semibold mb-1">Office
+                                        Hours</span>
+                                    <p class="text-sm md:text-base">Monday – Saturday : 9:00 AM – 6:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap gap-4 mt-10">
+                        <a href="https://maps.google.com/?q=Vinod+Tower+Jodhpur" target="_blank"
+                            rel="noopener noreferrer"
+                            class="inline-flex items-center gap-2.5 px-7 py-3.5 bg-navy hover:bg-gold text-white text-[11px] uppercase tracking-[0.22em] font-semibold transition-colors duration-300">
+                            <span>Get Directions</span>
+                            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                        </a>
+                        <a href="#enquiry"
+                            class="inline-flex items-center gap-2.5 px-7 py-3.5 border border-navy text-navy hover:bg-navy hover:text-white text-[11px] uppercase tracking-[0.22em] font-semibold transition-colors duration-300">
+                            <span>Contact Us</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div
+                    class="lg:col-span-7 min-h-[380px] lg:min-h-[460px] bg-softgrey border border-softgrey overflow-hidden">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d57250.93842383879!2d72.95132047789149!3d26.25570233094198!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39418fc8604bb9a7%3A0x8fadeb0f20dc113f!2sVinod%20Tower!5e0!3m2!1sen!2sin!4v1607761314028!5m2!1sen!2sin"
+                        class="w-full h-full border-0 min-h-[380px]" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade" title="Vinod Tower Corporate Office Location Map">
+                    </iframe>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 13: FOOTER (Crisp Inline SVG Icons & Clean Logo Contrast)     -->
+    <!-- ===================================================================== -->
+    <footer id="site-footer" class="bg-charcoal text-white pt-24 pb-12">
+        <div class="max-w-[1440px] mx-auto px-6 md:px-12">
+            <div class="grid md:grid-cols-2 lg:grid-cols-12 gap-12 pb-16 border-b border-white/15">
+
+                <!-- Brand Column -->
+                <div class="lg:col-span-4 space-y-5">
+                    <div class="inline-flex items-center gap-3 bg-white px-3.5 py-2">
+                        <img src="https://www.vinodgroup.com/wp-content/uploads/2020/12/cropped-logo_01.png"
+                            alt="Vinod Group Logo" class="h-10 w-auto object-contain" />
+                    </div>
+                    <p class="  italic text-xl text-gold">"Your Trust Is Our Strength"</p>
+                    <p class="text-white/70 text-sm leading-relaxed max-w-sm font-light">
+                        Established in 1997 in Jodhpur, Rajasthan, Vinod Group of Companies is a diversified business
+                        group committed to integrity, quality, and long-term value creation.
+                    </p>
+                    <!-- Inline SVG Social Media Icons (Guaranteed High-Contrast Visibility) -->
+                    <div class="flex items-center gap-3 pt-2">
+                        <a href="#contact" aria-label="LinkedIn"
+                            class="w-10 h-10 border border-gold/50 bg-white/5 hover:bg-gold text-gold hover:text-charcoal flex items-center justify-center transition-all duration-300">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path
+                                    d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                            </svg>
+                        </a>
+                        <a href="#contact" aria-label="Facebook"
+                            class="w-10 h-10 border border-gold/50 bg-white/5 hover:bg-gold text-gold hover:text-charcoal flex items-center justify-center transition-all duration-300">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path
+                                    d="M12 2.04c-5.5 0-10 4.49-10 10.02 0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 0 0 8.44-9.9c0-5.53-4.5-10.02-10-10.02z" />
+                            </svg>
+                        </a>
+                        <a href="#contact" aria-label="Instagram"
+                            class="w-10 h-10 border border-gold/50 bg-white/5 hover:bg-gold text-gold hover:text-charcoal flex items-center justify-center transition-all duration-300">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path
+                                    d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="lg:col-span-2">
+                    <h4 class="text-[11px] uppercase tracking-[0.24em] text-gold font-semibold mb-6">Quick Links</h4>
+                    <ul class="space-y-3.5 text-sm text-white/75 font-light">
+                        <li><a href="#hero" class="hover:text-gold transition-colors">Home</a></li>
+                        <li><a href="#about" class="hover:text-gold transition-colors">About Us</a></li>
+                        <li><a href="#leadership" class="hover:text-gold transition-colors">Chairman's Desk</a></li>
+                        <li><a href="#faq" class="hover:text-gold transition-colors">FAQ</a></li>
+                        <li><a href="#contact" class="hover:text-gold transition-colors">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Our Businesses -->
+                <div class="lg:col-span-3">
+                    <h4 class="text-[11px] uppercase tracking-[0.24em] text-gold font-semibold mb-6">Our Businesses</h4>
+                    <ul class="space-y-3.5 text-sm text-white/75 font-light">
+                        <li><a href="#businesses" class="hover:text-gold transition-colors">Vinod Infra Developers
+                                Ltd.</a></li>
+                        <li><a href="#businesses" class="hover:text-gold transition-colors">Siddharth Hotels</a></li>
+                        <li><a href="#businesses" class="hover:text-gold transition-colors">Vinod Shares Limited</a>
+                        </li>
+                        <li><a href="#social-responsibility" class="hover:text-gold transition-colors">Siddharth Social
+                                Services</a></li>
+                    </ul>
+                </div>
+
+                <!-- Our Projects & Contact -->
+                <div class="lg:col-span-3">
+                    <h4 class="text-[11px] uppercase tracking-[0.24em] text-gold font-semibold mb-6">Our Projects</h4>
+                    <ul class="space-y-3.5 text-sm text-white/75 font-light mb-6">
+                        <li><a href="#projects" class="hover:text-gold transition-colors">Siddharth Avenue</a></li>
+                        <li><a href="#projects" class="hover:text-gold transition-colors">Siddharth Residency</a></li>
+                        <li><a href="#projects" class="hover:text-gold transition-colors">The Grand Siddharth Hotel</a>
+                        </li>
+                    </ul>
+                    <p class="text-xs text-white/60 leading-relaxed">
+                        401, Vinod Tower, Kamla Nehru Nagar, Jodhpur - 342003, Rajasthan<br />
+                        info@vinodgroup.com · +91 95294 00400
+                    </p>
+                </div>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/60">
+                <p>Copyright &copy; 2026 Vinod Group of Companies. All rights reserved.</p>
+                <div class="flex items-center gap-6">
+                    <a href="#faq" class="hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#faq" class="hover:text-white transition-colors">Terms &amp; Conditions</a>
+                    <button id="back-to-top" type="button"
+                        class="inline-flex items-center gap-2 text-gold hover:text-white transition-colors uppercase tracking-widest font-semibold">
+                        <span>Top</span>
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+                            aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- ===================================================================== -->
+    <!-- EDITORIAL DETAIL MODAL                                                -->
+    <!-- ===================================================================== -->
+    <div id="info-modal"
+        class="fixed inset-0 z-50 hidden items-center justify-center bg-charcoal/80 backdrop-blur-sm p-4 md:p-8"
+        role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div
+            class="bg-white max-w-2xl w-full max-h-[85vh] overflow-y-auto border border-softgrey shadow-2xl p-8 md:p-12 relative">
+            <button id="close-modal" type="button"
+                class="absolute top-6 right-6 p-2 text-charcoal/60 hover:text-charcoal transition-colors"
+                aria-label="Close modal">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+            <span id="modal-eyebrow"
+                class="block text-gold text-xs uppercase tracking-[0.22em] font-semibold mb-2"></span>
+            <h3 id="modal-title" class="  text-3xl md:text-4xl text-charcoal mb-6"></h3>
+            <div id="modal-body" class="space-y-4 text-charcoal/80 text-sm md:text-base leading-relaxed"></div>
+        </div>
+    </div>
+
+    <!-- Main JavaScript -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
