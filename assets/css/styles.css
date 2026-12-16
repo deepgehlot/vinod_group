@@ -15,8 +15,15 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-h1, h2, h3, h4, h5, h6, .font-serif {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.font-serif {
   font-family: 'Optima', 'Candara', sans-serif;
+  text-transform: uppercase;
 }
 
 p {
@@ -35,25 +42,40 @@ p {
   bottom: -4px;
   width: 0%;
   height: 1px;
-  background-color: #C5A15B;
+  background-color: #7FB3D5;
   transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+#site-header.is-scrolled .nav-link::after {
+  background-color: #173B59;
 }
 
 .nav-link:hover::after {
   width: 100%;
 }
 
-/* Header scrolled state */
+/* Header scrolled state (Frosted Glass Blur) */
 #site-header.is-scrolled {
-  background-color: rgba(255, 255, 255, 0.96);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border-bottom: 1px solid #E8E8E5;
-  box-shadow: 0 4px 28px rgba(23, 59, 89, 0.05);
+  background-color: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  border-bottom: 1px solid rgba(232, 232, 229, 0.8);
+  box-shadow: 0 4px 28px rgba(23, 59, 89, 0.06);
 }
 
 #site-header.is-scrolled .header-text {
   color: #202B35;
+}
+
+#site-header.is-scrolled .header-cta {
+  color: #173B59;
+  border-color: rgba(23, 59, 89, 0.45);
+}
+
+#site-header.is-scrolled .header-cta:hover {
+  background-color: #173B59;
+  color: #FFFFFF;
+  border-color: #173B59;
 }
 
 #site-header.is-scrolled .header-subtext {
@@ -113,7 +135,7 @@ p {
   position: relative;
   z-index: 20;
   background-color: #FFFFFF;
-  box-shadow: 0 -30px 70px rgba(0, 0, 0, 0.22);
+  /* box-shadow: 0 -30px 70px rgba(0, 0, 0, 0.22); */
 }
 
 /* Featured Projects Full-Viewport Horizontal Showcase */
@@ -195,7 +217,7 @@ p {
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #C5A15B;
+  background: #235784;
 }
 
 /* Scroll line animation */

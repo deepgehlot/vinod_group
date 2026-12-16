@@ -49,7 +49,7 @@ document.addEventListener('DOMContentLoaded', () => {
     slides[currentSlide].classList.remove('active');
     dots[currentSlide].classList.remove('text-white');
     dots[currentSlide].classList.add('text-white/50');
-    dots[currentSlide].querySelector('.dot-bar').classList.remove('w-9', 'h-[2px]', 'bg-gold');
+    dots[currentSlide].querySelector('.dot-bar').classList.remove('w-9', 'h-[2px]', 'bg-skyaccent');
     dots[currentSlide].querySelector('.dot-bar').classList.add('w-4', 'h-[1px]', 'bg-white/40');
 
     currentSlide = (index + slides.length) % slides.length;
@@ -57,7 +57,7 @@ document.addEventListener('DOMContentLoaded', () => {
     slides[currentSlide].classList.add('active');
     dots[currentSlide].classList.add('text-white');
     dots[currentSlide].classList.remove('text-white/50');
-    dots[currentSlide].querySelector('.dot-bar').classList.add('w-9', 'h-[2px]', 'bg-gold');
+    dots[currentSlide].querySelector('.dot-bar').classList.add('w-9', 'h-[2px]', 'bg-skyaccent');
     dots[currentSlide].querySelector('.dot-bar').classList.remove('w-4', 'h-[1px]', 'bg-white/40');
   };
 

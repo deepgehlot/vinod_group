@@ -25,8 +25,9 @@
                     colors: {
                         navy: '#173B59',
                         charcoal: '#202B35',
-                        gold: '#C5A15B',
-                        'gold-light': '#D9BA7A',
+                        gold: '#173B59',
+                        skyaccent: '#7FB3D5',
+                        'gold-light': '#235784',
                         offwhite: '#F5F5F3',
                         softgrey: '#E8E8E5',
                     },
@@ -61,34 +62,24 @@
     <header id="site-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500 py-5">
         <div class="max-w-[1440px] mx-auto px-6 md:px-12 flex items-center justify-between">
 
-            <!-- Brand Logo -->
+            <!-- Brand Logo (No Background Box) -->
             <a href="#hero" class="flex items-center gap-3.5 group focus:outline-none"
                 aria-label="Vinod Group of Companies Home">
-                <div class="bg-white/95 px-2.5 py-1.5 shadow-sm">
-                    <img src="https://www.vinodgroup.com/wp-content/uploads/2020/12/cropped-logo_01.png"
-                        alt="Vinod Group of Companies Logo" class="h-8 md:h-9 w-auto object-contain" />
-                </div>
-                <div class="hidden sm:block pl-1">
-                    <span
-                        class="header-text block   text-lg tracking-[0.18em] uppercase font-medium text-white transition-colors duration-300">Vinod
-                        Group</span>
-                    <span
-                        class="header-subtext block text-[10px] tracking-[0.26em] uppercase text-white/75 transition-colors duration-300">Est.
-                        1997 · Jodhpur</span>
-                </div>
+                <img src="./assets/images/vinod-logo.png" alt="Vinod Group of Companies Logo"
+                    class="h-9 md:h-10 w-auto object-contain" />
             </a>
 
             <!-- Desktop Navigation -->
             <nav class="hidden lg:flex items-center gap-10" aria-label="Primary Navigation">
                 <a href="#hero"
-                    class="nav-link header-text text-[11px] uppercase tracking-[0.24em] font-medium text-white hover:text-gold transition-colors">Home</a>
+                    class="nav-link header-text text-[11px] uppercase tracking-[0.24em] font-medium text-white hover:text-skyaccent transition-colors">Home</a>
                 <a href="#about"
-                    class="nav-link header-text text-[11px] uppercase tracking-[0.24em] font-medium text-white hover:text-gold transition-colors">About
+                    class="nav-link header-text text-[11px] uppercase tracking-[0.24em] font-medium text-white hover:text-skyaccent transition-colors">About
                     Us</a>
 
                 <div class="relative group">
                     <a href="#businesses"
-                        class="nav-link header-text text-[11px] uppercase tracking-[0.24em] font-medium text-white hover:text-gold transition-colors inline-flex items-center gap-1.5 py-2">
+                        class="nav-link header-text text-[11px] uppercase tracking-[0.24em] font-medium text-white hover:text-skyaccent transition-colors inline-flex items-center gap-1.5 py-2">
                         Our Businesses
                         <i data-lucide="chevron-down"
                             class="w-3.5 h-3.5 transition-transform duration-300 group-hover:rotate-180"></i>
@@ -125,15 +116,15 @@
                 </div>
 
                 <a href="#projects"
-                    class="nav-link header-text text-[11px] uppercase tracking-[0.24em] font-medium text-white hover:text-gold transition-colors">Projects</a>
+                    class="nav-link header-text text-[11px] uppercase tracking-[0.24em] font-medium text-white hover:text-skyaccent transition-colors">Projects</a>
                 <a href="#contact"
-                    class="nav-link header-text text-[11px] uppercase tracking-[0.24em] font-medium text-white hover:text-gold transition-colors">Contact</a>
+                    class="nav-link header-text text-[11px] uppercase tracking-[0.24em] font-medium text-white hover:text-skyaccent transition-colors">Contact</a>
             </nav>
 
             <!-- Desktop CTA & Mobile Menu Toggle -->
             <div class="flex items-center gap-4">
                 <a href="#enquiry"
-                    class="hidden md:inline-flex items-center gap-2 px-6 py-3 bg-gold hover:bg-navy text-white text-[11px] uppercase tracking-[0.22em] font-semibold transition-all duration-300">
+                    class="header-cta hidden md:inline-flex items-center gap-2 px-6 py-2.5 border border-white/40 hover:border-skyaccent text-white hover:text-skyaccent text-[11px] uppercase tracking-[0.22em] font-medium transition-all duration-300">
                     <span>Enquire Now</span>
                     <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
                 </a>
@@ -153,30 +144,30 @@
         aria-hidden="true">
         <div class="flex items-center justify-between border-b border-white/10 pb-6">
             <span class="  text-2xl tracking-[0.2em] uppercase text-white">Vinod Group</span>
-            <button id="mobile-close-btn" type="button" class="p-2 text-white hover:text-gold transition-colors"
+            <button id="mobile-close-btn" type="button" class="p-2 text-white hover:text-skyaccent transition-colors"
                 aria-label="Close Navigation Menu">
                 <i data-lucide="x" class="w-6 h-6"></i>
             </button>
         </div>
 
         <nav class="flex flex-col gap-6 my-auto" aria-label="Mobile Navigation">
-            <a href="#hero" class="mobile-nav-link   text-3xl text-white hover:text-gold transition-colors">Home</a>
-            <a href="#about" class="mobile-nav-link   text-3xl text-white hover:text-gold transition-colors">About
+            <a href="#hero" class="mobile-nav-link text-3xl text-white hover:text-skyaccent transition-colors">Home</a>
+            <a href="#about" class="mobile-nav-link text-3xl text-white hover:text-skyaccent transition-colors">About
                 Us</a>
-            <a href="#businesses" class="mobile-nav-link   text-3xl text-white hover:text-gold transition-colors">Our
+            <a href="#businesses" class="mobile-nav-link text-3xl text-white hover:text-skyaccent transition-colors">Our
                 Businesses</a>
             <a href="#projects"
-                class="mobile-nav-link   text-3xl text-white hover:text-gold transition-colors">Projects</a>
+                class="mobile-nav-link text-3xl text-white hover:text-skyaccent transition-colors">Projects</a>
             <a href="#leadership"
-                class="mobile-nav-link   text-3xl text-white hover:text-gold transition-colors">Chairman's
+                class="mobile-nav-link text-3xl text-white hover:text-skyaccent transition-colors">Chairman's
                 Desk</a>
             <a href="#contact"
-                class="mobile-nav-link   text-3xl text-white hover:text-gold transition-colors">Contact</a>
+                class="mobile-nav-link text-3xl text-white hover:text-skyaccent transition-colors">Contact</a>
         </nav>
 
         <div class="border-t border-white/10 pt-6 space-y-4">
             <a href="#enquiry"
-                class="mobile-nav-link block w-full text-center py-3.5 bg-gold text-white text-xs uppercase tracking-[0.22em] font-semibold">
+                class="mobile-nav-link block w-full text-center py-3.5 border border-white/40 hover:border-skyaccent text-white hover:text-skyaccent text-xs uppercase tracking-[0.22em] font-medium transition-colors">
                 Enquire Now
             </a>
             <p class="text-xs text-white/60 text-center">401, Vinod Tower, Jodhpur · +91 95294 00400</p>
@@ -210,39 +201,39 @@
         </div>
 
         <!-- Subtle Vertical Architectural Framing Line -->
-        <div class="hidden lg:block absolute left-12 top-32 bottom-28 w-[1px] bg-white/15 z-10 pointer-events-none">
-        </div>
+        <!-- <div class="hidden lg:block absolute left-12 top-32 bottom-28 w-[1px] bg-white/15 z-10 pointer-events-none"> -->
+        <!-- </div> -->
 
         <!-- Hero Content -->
         <div class="relative z-10 max-w-[1440px] mx-auto px-6 md:px-12 lg:pl-24 w-full">
             <div class="grid lg:grid-cols-12 gap-10 items-end">
                 <div class="lg:col-span-8">
                     <div class="hero-reveal flex items-center gap-3.5 mb-7">
-                        <span class="w-10 h-[1px] bg-gold"></span>
-                        <span class="text-gold text-[11px] uppercase tracking-[0.34em] font-medium">Vinod Group of
+                        <span class="w-10 h-[1px] bg-skyaccent"></span>
+                        <span class="text-skyaccent text-[11px] uppercase tracking-[0.34em] font-medium">Vinod Group of
                             Companies</span>
                     </div>
 
                     <h1
-                        class="hero-reveal   text-5xl sm:text-6xl md:text-7xl lg:text-[5.5rem] text-white font-normal leading-[1.02] tracking-tight mb-7">
+                        class="hero-reveal text-4xl sm:text-5xl md:text-[3.5rem] lg:text-[4rem] text-white font-normal leading-[1.06] tracking-tight mb-6">
                         Building Trust.<br />
-                        <span class="italic  text-white/95">Creating Landmarks.</span>
+                        <span class="italic text-white/95">Creating Landmarks.</span>
                     </h1>
 
-                    <p class="hero-reveal text-white/80 text-base md:text-lg max-w-xl leading-relaxed font-light mb-11">
+                    <p class="hero-reveal text-white/80 text-base md:text-lg max-w-xl leading-relaxed font-light mb-10">
                         A legacy of excellence across real estate, hospitality, financial services and social
                         development.
                     </p>
 
                     <div class="hero-reveal flex flex-wrap items-center gap-4">
                         <a href="#businesses"
-                            class="group inline-flex items-center gap-3 px-8 py-4 bg-gold hover:bg-white text-white hover:text-charcoal text-[11px] uppercase tracking-[0.24em] font-semibold transition-all duration-300">
+                            class="group inline-flex items-center gap-3 px-8 py-4 border border-white/40 hover:border-skyaccent text-white hover:text-skyaccent text-[11px] uppercase tracking-[0.24em] font-medium transition-all duration-300">
                             <span>Explore Our Businesses</span>
                             <i data-lucide="arrow-right"
                                 class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1"></i>
                         </a>
                         <a href="#enquiry"
-                            class="inline-flex items-center gap-3 px-8 py-4 border border-white/40 hover:border-gold text-white hover:text-gold text-[11px] uppercase tracking-[0.24em] font-medium transition-all duration-300">
+                            class="inline-flex items-center gap-3 px-8 py-4 border border-white/40 hover:border-skyaccent text-white hover:text-skyaccent text-[11px] uppercase tracking-[0.24em] font-medium transition-all duration-300">
                             <span>Get in Touch</span>
                         </a>
                     </div>
@@ -255,7 +246,7 @@
                             class="hero-dot group flex items-center gap-2 text-xs tracking-widest text-white"
                             data-slide="0" aria-label="Slide 1">
                             <span class="font-medium">01</span>
-                            <span class="dot-bar w-9 h-[2px] bg-gold transition-all duration-300"></span>
+                            <span class="dot-bar w-9 h-[2px] bg-skyaccent transition-all duration-300"></span>
                         </button>
                         <button type="button"
                             class="hero-dot group flex items-center gap-2 text-xs tracking-widest text-white/50 hover:text-white"
@@ -272,12 +263,12 @@
                     </div>
 
                     <a href="#about"
-                        class="hidden lg:flex items-center gap-3 text-white/70 hover:text-gold transition-colors"
+                        class="hidden lg:flex items-center gap-3 text-white/70 hover:text-skyaccent transition-colors"
                         aria-label="Scroll to About Section">
-                        <span class="text-[10px] uppercase tracking-[0.28em]">Scroll</span>
-                        <div class="w-[1px] h-12 bg-white/25 overflow-hidden relative">
-                            <div class="w-full h-1/2 bg-gold animate-scroll-line"></div>
-                        </div>
+                        <!-- <span class="text-[10px] uppercase tracking-[0.28em]">Scroll</span> -->
+                        <!-- <div class="w-[1px] h-12 bg-white/25 overflow-hidden relative">
+                            <div class="w-full h-1/2 bg-skyaccent animate-scroll-line"></div>
+                        </div> -->
                     </a>
                 </div>
             </div>
@@ -289,49 +280,52 @@
     <!-- SECTION 3: ABOUT VINOD GROUP (Single-Viewport Editorial Fit)          -->
     <!-- ===================================================================== -->
     <section id="about" class="py-16 md:py-24 bg-white">
-        <div class="max-w-[1440px] mx-auto px-6 md:px-12">
-            <div class="grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+        <div class="max-w-[1440px] mx-auto px-6 md:px-12 ">
+            <div class="flex gap-10 lg:gap-16  justify-center  items-center">
 
                 <!-- Left Architectural Image -->
-                <div class="lg:col-span-6 relative gsap-about-img">
+                <!-- <div class="lg:col-span-6 relative gsap-about-img">
                     <div class="relative overflow-hidden aspect-[4/3] max-h-[460px] w-full bg-offwhite">
                         <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=85"
                             alt="Architectural landmark embodying Vinod Group's vision" loading="lazy"
                             class="w-full h-full object-cover" />
                     </div>
                     <div class="absolute -bottom-5 right-4 md:right-8 bg-navy text-white px-7 py-6 shadow-2xl">
-                        <span class="block text-gold text-[10px] uppercase tracking-[0.28em] mb-1">Established</span>
+                        <span
+                            class="block text-skyaccent text-[10px] uppercase tracking-[0.28em] mb-1">Established</span>
                         <span class="block   text-4xl font-medium tracking-tight leading-none">1997</span>
                         <span class="block text-[11px] text-white/75 mt-1.5">Jodhpur, Rajasthan</span>
                     </div>
-                </div>
+                </div> -->
 
-                <!-- Right Editorial Content -->
-                <div class="lg:col-span-6 gsap-about-text pt-4 lg:pt-0">
-                    <div class="flex items-center gap-3 mb-4">
+                <!-- Centered Editorial Content -->
+                <div class="gsap-about-text pt-4 lg:pt-0 max-w-3xl mx-auto text-center flex flex-col items-center">
+                    <div class="flex items-center justify-center gap-3 mb-4">
                         <span class="w-8 h-[1px] bg-gold"></span>
                         <span class="text-gold text-[11px] uppercase tracking-[0.28em] font-semibold">About Vinod
                             Group</span>
+                        <span class="w-8 h-[1px] bg-gold"></span>
                     </div>
 
-                    <h2 class="text-3xl md:text-4xl lg:text-[3.1rem] text-charcoal  mb-5 flex flex-col gap-2">
-                        <span> A Legacy Built on Trust.</span>
+                    <h2
+                        class="text-2xl sm:text-3xl md:text-4xl text-charcoal mb-5 flex flex-col items-center gap-1.5 leading-snug">
+                        <span>A Legacy Built on Trust.</span>
                         <span class="italic text-navy font-normal">A Vision for Tomorrow.</span>
                     </h2>
 
-                    <p class="text-charcoal/80 text-sm md:text-base leading-relaxed mb-4 font-light">
+                    <p class="text-charcoal/80 text-sm md:text-base leading-relaxed mb-4 font-light max-w-2xl">
                         Vinod Group of Companies, established in 1997 under the leadership of Mr. Vinod Singhvi and Mrs.
                         Sunita Singhvi in Jodhpur, Rajasthan, has grown into a dynamic diversified business group.
                     </p>
 
-                    <p class="text-charcoal/70 text-sm md:text-base leading-relaxed mb-8 font-light">
+                    <p class="text-charcoal/70 text-sm md:text-base leading-relaxed mb-8 font-light max-w-2xl">
                         With a firm foundation in capital markets, the group has expanded across real estate,
                         hospitality, financial broking, and inclusive social welfare—guided by transparency and
                         long-term value.
                     </p>
 
                     <button type="button" id="open-story-modal"
-                        class="group inline-flex items-center gap-3.5 text-[11px] uppercase tracking-[0.24em] font-semibold text-navy hover:text-gold transition-colors">
+                        class="group inline-flex items-center justify-center gap-3.5 text-[11px] uppercase tracking-[0.24em] font-semibold text-navy hover:text-gold transition-colors">
                         <span>Read Our Story</span>
                         <span
                             class="w-10 h-10 rounded-full border border-navy/25 group-hover:border-gold flex items-center justify-center transition-colors">
@@ -356,12 +350,12 @@
                 class="absolute inset-0 bg-gradient-to-t from-charcoal/80 via-charcoal/35 to-charcoal/50 flex items-center justify-center text-center px-6">
                 <div class="interlude-quote max-w-3xl">
                     <div class="flex items-center justify-center gap-3 mb-5">
-                        <span class="w-8 h-[1px] bg-gold"></span>
-                        <span class="text-gold text-[11px] uppercase tracking-[0.36em] font-medium">Our
+                        <span class="w-8 h-[1px] bg-skyaccent"></span>
+                        <span class="text-skyaccent text-[11px] uppercase tracking-[0.36em] font-medium">Our
                             Philosophy</span>
-                        <span class="w-8 h-[1px] bg-gold"></span>
+                        <span class="w-8 h-[1px] bg-skyaccent"></span>
                     </div>
-                    <p class="  text-4xl md:text-5xl lg:text-6xl text-white font-normal leading-tight tracking-wide">
+                    <p class="text-3xl md:text-4xl lg:text-5xl text-white font-normal leading-tight tracking-wide">
                         &ldquo;Your Trust Is Our Strength&rdquo;
                     </p>
                 </div>
@@ -380,7 +374,7 @@
             <div class="text-center max-w-2xl mx-auto mb-14 gsap-heading">
                 <span class="block text-gold text-[11px] uppercase tracking-[0.3em] font-semibold mb-3">Our
                     Businesses</span>
-                <h2 class="  text-4xl md:text-5xl text-charcoal leading-[1.12] uppercase tracking-wide mb-4">
+                <h2 class="text-3xl md:text-4xl uppercase text-charcoal leading-[1.15] tracking-wide mb-4">
                     Four Pillars of Excellence
                 </h2>
                 <p class="text-charcoal/70 text-sm md:text-base leading-relaxed font-light">
@@ -405,7 +399,7 @@
                                 <span
                                     class="block text-[10px] uppercase tracking-[0.24em] text-gold font-semibold mb-1.5">01
                                     · Real Estate</span>
-                                <h3 class="  text-2xl text-charcoal uppercase tracking-wide mb-2.5">
+                                <h3 class="text-xl md:text-2xl text-charcoal tracking-wide mb-2.5">
                                     Vinod Infra Developers Ltd.
                                 </h3>
                                 <p class="text-charcoal/70 text-sm leading-relaxed font-light mb-6">
@@ -434,7 +428,7 @@
                                 <span
                                     class="block text-[10px] uppercase tracking-[0.24em] text-gold font-semibold mb-1.5">02
                                     · Hotels &amp; Hospitality</span>
-                                <h3 class="  text-2xl text-charcoal uppercase tracking-wide mb-2.5">
+                                <h3 class="text-xl md:text-2xl text-charcoal tracking-wide mb-2.5">
                                     Siddharth Hotels
                                 </h3>
                                 <p class="text-charcoal/70 text-sm leading-relaxed font-light mb-6">
@@ -463,7 +457,7 @@
                                 <span
                                     class="block text-[10px] uppercase tracking-[0.24em] text-gold font-semibold mb-1.5">03
                                     · Shares &amp; Commodities</span>
-                                <h3 class="  text-2xl text-charcoal uppercase tracking-wide mb-2.5">
+                                <h3 class="text-xl md:text-2xl text-charcoal tracking-wide mb-2.5">
                                     Vinod Shares Limited
                                 </h3>
                                 <p class="text-charcoal/70 text-sm leading-relaxed font-light mb-6">
@@ -492,7 +486,7 @@
                                 <span
                                     class="block text-[10px] uppercase tracking-[0.24em] text-gold font-semibold mb-1.5">04
                                     · Social Services</span>
-                                <h3 class="  text-2xl text-charcoal uppercase tracking-wide mb-2.5">
+                                <h3 class="text-xl md:text-2xl text-charcoal tracking-wide mb-2.5">
                                     Siddharth Social Services
                                 </h3>
                                 <p class="text-charcoal/70 text-sm leading-relaxed font-light mb-6">
@@ -538,34 +532,34 @@
     <!-- ===================================================================== -->
     <!-- SECTION 5: WHY CHOOSE VINOD GROUP (OMNIYAT-Inspired Values Grid)      -->
     <!-- ===================================================================== -->
-    <section id="why-choose" class="py-24 md:py-36 bg-offwhite border-y border-softgrey">
+    <section id="why-choose" class="py-24 md:py-36 ">
         <div class="max-w-[1440px] mx-auto px-6 md:px-12">
 
             <div class="text-center max-w-2xl mx-auto mb-20 gsap-heading">
                 <span class="block text-gold text-[11px] uppercase tracking-[0.3em] font-semibold mb-3">Why Choose
                     Us</span>
-                <h2 class="  text-4xl md:text-5xl text-charcoal uppercase tracking-wide">
+                <h2 class="text-3xl md:text-4xl text-charcoal tracking-wide">
                     Our Core Values
                 </h2>
             </div>
 
             <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-6">
                 <div class="value-card bg-white p-8 border border-softgrey">
-                    <h3 class="  text-3xl text-gold mb-4 pb-4 border-b border-softgrey">Legacy</h3>
+                    <h3 class="text-2xl text-gold mb-4 pb-4 border-b border-softgrey">Legacy</h3>
                     <p class="text-charcoal/75 text-sm leading-relaxed font-light">
                         Established in 1997 in Jodhpur, built on strong moral values and enduring industry trust.
                     </p>
                 </div>
 
                 <div class="value-card bg-white p-8 border border-softgrey">
-                    <h3 class="  text-3xl text-gold mb-4 pb-4 border-b border-softgrey">Diversity</h3>
+                    <h3 class="text-2xl text-gold mb-4 pb-4 border-b border-softgrey">Diversity</h3>
                     <p class="text-charcoal/75 text-sm leading-relaxed font-light">
                         Multiple business verticals spanning real estate, hospitality, capital markets, and social care.
                     </p>
                 </div>
 
                 <div class="value-card bg-white p-8 border border-softgrey">
-                    <h3 class="  text-3xl text-gold mb-4 pb-4 border-b border-softgrey">Quality</h3>
+                    <h3 class="text-2xl text-gold mb-4 pb-4 border-b border-softgrey">Quality</h3>
                     <p class="text-charcoal/75 text-sm leading-relaxed font-light">
                         Thoughtfully planned spaces and attentive execution that define every residential and hotel
                         project.
@@ -573,14 +567,14 @@
                 </div>
 
                 <div class="value-card bg-white p-8 border border-softgrey">
-                    <h3 class="  text-3xl text-gold mb-4 pb-4 border-b border-softgrey">Client-First</h3>
+                    <h3 class="text-2xl text-gold mb-4 pb-4 border-b border-softgrey">Client-First</h3>
                     <p class="text-charcoal/75 text-sm leading-relaxed font-light">
                         Transparent, prudent systems designed to help clients pursue and achieve their aspirations.
                     </p>
                 </div>
 
                 <div class="value-card bg-white p-8 border border-softgrey md:col-span-2 lg:col-span-1">
-                    <h3 class="  text-3xl text-gold mb-4 pb-4 border-b border-softgrey">Vision</h3>
+                    <h3 class="text-2xl text-gold mb-4 pb-4 border-b border-softgrey">Vision</h3>
                     <p class="text-charcoal/75 text-sm leading-relaxed font-light">
                         Fostering synergy that drives long-term growth for partners, clients, and society alike.
                     </p>
@@ -629,9 +623,8 @@
                                 Vinod Infra Developers &amp; Siddharth Hotels
                             </span>
                             <h2
-                                class="project-intro-anim   text-5xl sm:text-6xl md:text-7xl lg:text-[5.5rem] text-charcoal font-normal leading-[1.05] tracking-tight mb-7">
-                                Architectural<br />
-                                <span class="italic text-navy font-light">Landmarks</span>
+                                class="project-intro-anim text-3xl sm:text-4xl md:text-5xl text-charcoal font-normal leading-tight tracking-tight mb-6">
+                                Architectural Landmarks
                             </h2>
                             <p
                                 class="project-intro-anim text-charcoal/70 text-base md:text-lg max-w-xl mx-auto leading-relaxed font-light mb-10">
@@ -664,7 +657,7 @@
                                         class="px-3 py-1 bg-offwhite text-[10px] uppercase tracking-[0.18em] font-semibold text-navy border border-softgrey">Completed
                                         &amp; Sold Out</span>
                                 </div>
-                                <h3 class="h-panel-text   text-3xl md:text-5xl text-charcoal mb-5">Siddharth
+                                <h3 class="h-panel-text text-2xl md:text-4xl text-charcoal mb-4">Siddharth
                                     Avenue</h3>
                                 <p
                                     class="h-panel-text text-charcoal/75 text-sm md:text-base leading-relaxed font-light mb-8">
@@ -673,7 +666,7 @@
                                     parking.
                                 </p>
                                 <button type="button"
-                                    class="h-panel-text open-project-modal inline-flex items-center gap-3 px-7 py-3.5 bg-navy hover:bg-gold text-white text-[11px] uppercase tracking-[0.22em] font-semibold transition-colors w-fit"
+                                    class="h-panel-text open-project-modal inline-flex items-center gap-3 px-7 py-3.5 border border-navy text-navy hover:bg-navy hover:text-white text-[11px] uppercase tracking-[0.22em] font-semibold transition-colors w-fit"
                                     data-project="avenue">
                                     <span>Explore Project</span>
                                     <i data-lucide="arrow-right" class="w-4 h-4"></i>
@@ -700,7 +693,7 @@
                                         class="px-3 py-1 bg-offwhite text-[10px] uppercase tracking-[0.18em] font-semibold text-navy border border-softgrey">Completed
                                         &amp; Entirely Reserved</span>
                                 </div>
-                                <h3 class="h-panel-text   text-3xl md:text-5xl text-charcoal mb-5">Siddharth
+                                <h3 class="h-panel-text text-2xl md:text-4xl text-charcoal mb-4">Siddharth
                                     Residency</h3>
                                 <p
                                     class="h-panel-text text-charcoal/75 text-sm md:text-base leading-relaxed font-light mb-8">
@@ -709,7 +702,7 @@
                                     lifts.
                                 </p>
                                 <button type="button"
-                                    class="h-panel-text open-project-modal inline-flex items-center gap-3 px-7 py-3.5 bg-navy hover:bg-gold text-white text-[11px] uppercase tracking-[0.22em] font-semibold transition-colors w-fit"
+                                    class="h-panel-text open-project-modal inline-flex items-center gap-3 px-7 py-3.5 border border-navy text-navy hover:bg-navy hover:text-white text-[11px] uppercase tracking-[0.22em] font-semibold transition-colors w-fit"
                                     data-project="residency">
                                     <span>Explore Project</span>
                                     <i data-lucide="arrow-right" class="w-4 h-4"></i>
@@ -735,7 +728,7 @@
                                         class="px-3 py-1 bg-gold/15 text-[10px] uppercase tracking-[0.18em] font-semibold text-charcoal">Coming
                                         Soon</span>
                                 </div>
-                                <h3 class="h-panel-text   text-3xl md:text-5xl text-charcoal mb-5">The Grand
+                                <h3 class="h-panel-text text-2xl md:text-4xl text-charcoal mb-4">The Grand
                                     Siddharth Hotel</h3>
                                 <p
                                     class="h-panel-text text-charcoal/75 text-sm md:text-base leading-relaxed font-light mb-8">
@@ -743,7 +736,7 @@
                                     three banquet halls spanning 2,500 sq. ft. each, and a serene landscaped garden.
                                 </p>
                                 <button type="button"
-                                    class="h-panel-text open-project-modal inline-flex items-center gap-3 px-7 py-3.5 bg-navy hover:bg-gold text-white text-[11px] uppercase tracking-[0.22em] font-semibold transition-colors w-fit"
+                                    class="h-panel-text open-project-modal inline-flex items-center gap-3 px-7 py-3.5 border border-navy text-navy hover:bg-navy hover:text-white text-[11px] uppercase tracking-[0.22em] font-semibold transition-colors w-fit"
                                     data-project="grand">
                                     <span>Explore Project</span>
                                     <i data-lucide="arrow-right" class="w-4 h-4"></i>
@@ -770,19 +763,18 @@
     <!-- ===================================================================== -->
     <!-- SECTION 7: CHAIRMAN'S MESSAGE                                         -->
     <!-- ===================================================================== -->
-    <section id="leadership" class="py-28 md:py-36 bg-offwhite">
+    <section id="leadership" class="py-28 md:py-36 ">
         <div class="max-w-[1440px] mx-auto px-6 md:px-12">
 
             <div class="text-center max-w-2xl mx-auto mb-16 gsap-heading">
                 <span
                     class="block text-gold text-[11px] uppercase tracking-[0.3em] font-semibold mb-3">Leadership</span>
-                <h2 class="  text-4xl md:text-5xl text-charcoal leading-[1.12] uppercase tracking-wide">
+                <h2 class="text-3xl md:text-4xl text-charcoal leading-[1.15] tracking-wide">
                     Chairman's Desk
                 </h2>
             </div>
 
-            <div
-                class="bg-white border border-softgrey grid lg:grid-cols-12 items-stretch overflow-hidden gsap-chairman">
+            <div class="bg-white  grid lg:grid-cols-12 items-stretch overflow-hidden gsap-chairman">
                 <div class="lg:col-span-5 relative bg-charcoal min-h-[380px] lg:min-h-[520px] overflow-hidden">
                     <img src="https://www.vinodgroup.com/wp-content/uploads/2023/12/PHOTO-2023-12-10-17-13-12-1-300x345.jpg"
                         alt="Mr. Vinod Singhvi, Chairman & Managing Director of Vinod Group" loading="lazy"
@@ -790,7 +782,7 @@
                 </div>
 
                 <div class="lg:col-span-7 p-8 sm:p-12 lg:p-16 flex flex-col justify-center">
-                    <h3 class="  text-3xl md:text-4xl text-charcoal mb-1.5">Mr. Vinod Singhvi</h3>
+                    <h3 class="text-2xl md:text-3xl text-charcoal mb-1.5">Mr. Vinod Singhvi</h3>
                     <p class="text-gold text-xs uppercase tracking-[0.22em] font-semibold mb-8">
                         Founder, Chairman &amp; Managing Director
                     </p>
@@ -810,7 +802,7 @@
 
                     <div>
                         <button type="button" id="open-chairman-modal"
-                            class="inline-flex items-center gap-3 px-7 py-3.5 bg-navy hover:bg-gold text-white text-[11px] uppercase tracking-[0.22em] font-semibold transition-colors duration-300">
+                            class="inline-flex items-center gap-3 px-7 py-3.5 border border-navy text-navy hover:bg-navy hover:text-white text-[11px] uppercase tracking-[0.22em] font-semibold transition-colors duration-300">
                             <span>Read Full Message</span>
                             <i data-lucide="arrow-right" class="w-4 h-4"></i>
                         </button>
@@ -827,12 +819,12 @@
     <!-- ===================================================================== -->
     <section id="glance" class="py-24 md:py-32 bg-navy text-white">
         <div class="max-w-[1440px] mx-auto px-6 md:px-12">
-            <div
-                class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16 border-b border-white/15 pb-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16  pb-8">
                 <div>
-                    <span class="block text-gold text-[11px] uppercase tracking-[0.28em] font-semibold mb-3">Group at a
+                    <span class="block text-skyaccent text-[11px] uppercase tracking-[0.28em] font-semibold mb-3">Group
+                        at a
                         Glance</span>
-                    <h2 class="  text-3xl md:text-5xl text-white">Verified Milestones</h2>
+                    <h2 class="text-2xl md:text-4xl text-white">Verified Milestones</h2>
                 </div>
                 <p class="text-white/70 text-sm max-w-md font-light">
                     Key milestones reflecting our journey since 1997 across Jodhpur's real estate, capital markets,
@@ -841,37 +833,40 @@
             </div>
 
             <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
-                <div class="border-l border-gold/40 pl-6">
-                    <div class="  text-4xl md:text-6xl text-white font-medium mb-2">
+                <div class="border-l border-skyaccent/40 pl-6">
+                    <div class="text-4xl md:text-6xl text-white font-medium mb-2">
                         <span class="stat-counter" data-target="1997" data-no-comma="true">1997</span>
                     </div>
-                    <p class="text-gold text-[11px] uppercase tracking-[0.22em] font-semibold mb-1">Year Established</p>
+                    <p class="text-skyaccent text-[11px] uppercase tracking-[0.22em] font-semibold mb-1">Year
+                        Established</p>
                     <p class="text-white/65 text-xs">Founded in Jodhpur, Rajasthan</p>
                 </div>
 
-                <div class="border-l border-gold/40 pl-6">
-                    <div class="  text-4xl md:text-6xl text-white font-medium mb-2">
+                <div class="border-l border-skyaccent/40 pl-6">
+                    <div class="text-4xl md:text-6xl text-white font-medium mb-2">
                         <span class="stat-counter" data-target="4">4</span>
                     </div>
-                    <p class="text-gold text-[11px] uppercase tracking-[0.22em] font-semibold mb-1">Business Verticals
+                    <p class="text-skyaccent text-[11px] uppercase tracking-[0.22em] font-semibold mb-1">Business
+                        Verticals
                     </p>
                     <p class="text-white/65 text-xs">Real Estate, Hotels, Finance &amp; Social</p>
                 </div>
 
-                <div class="border-l border-gold/40 pl-6">
-                    <div class="  text-4xl md:text-6xl text-white font-medium mb-2">
+                <div class="border-l border-skyaccent/40 pl-6">
+                    <div class="text-4xl md:text-6xl text-white font-medium mb-2">
                         <span class="stat-counter" data-target="19">19</span>+
                     </div>
-                    <p class="text-gold text-[11px] uppercase tracking-[0.22em] font-semibold mb-1">Years Market
+                    <p class="text-skyaccent text-[11px] uppercase tracking-[0.22em] font-semibold mb-1">Years Market
                         Expertise</p>
                     <p class="text-white/65 text-xs">Indian Capital Market Leadership</p>
                 </div>
 
-                <div class="border-l border-gold/40 pl-6">
-                    <div class="  text-4xl md:text-6xl text-white font-medium mb-2">
+                <div class="border-l border-skyaccent/40 pl-6">
+                    <div class="text-4xl md:text-6xl text-white font-medium mb-2">
                         <span class="stat-counter" data-target="25000">25,000</span>+
                     </div>
-                    <p class="text-gold text-[11px] uppercase tracking-[0.22em] font-semibold mb-1">Students Empowered
+                    <p class="text-skyaccent text-[11px] uppercase tracking-[0.22em] font-semibold mb-1">Students
+                        Empowered
                     </p>
                     <p class="text-white/65 text-xs">Via Siddharth Social Services</p>
                 </div>
@@ -944,9 +939,9 @@
     <!-- ===================================================================== -->
     <!-- SECTION 10: REQUEST A CALL BACK                                       -->
     <!-- ===================================================================== -->
-    <section id="enquiry" class="py-28 md:py-36 bg-offwhite">
+    <section id="enquiry" class="py-28 md:py-36 ">
         <div class="max-w-[1440px] mx-auto px-6 md:px-12">
-            <div class="bg-white border border-softgrey grid lg:grid-cols-12 overflow-hidden">
+            <div class="bg-white  grid lg:grid-cols-12 overflow-hidden">
 
                 <div class="lg:col-span-5 relative min-h-[340px] bg-navy overflow-hidden">
                     <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85"
@@ -954,9 +949,10 @@
                         class="w-full h-full object-cover opacity-80" />
                     <div
                         class="absolute inset-0 bg-gradient-to-t from-navy/95 via-navy/50 to-navy/30 p-8 md:p-12 flex flex-col justify-end text-white">
-                        <span class="text-gold text-[11px] uppercase tracking-[0.28em] font-semibold mb-3">Request a
+                        <span class="text-skyaccent text-[11px] uppercase tracking-[0.28em] font-semibold mb-3">Request
+                            a
                             Call Back</span>
-                        <h2 class="  text-3xl md:text-4xl leading-tight mb-4">
+                        <h2 class="text-2xl md:text-3xl leading-tight mb-4">
                             Let's Build Something Meaningful Together.
                         </h2>
                         <p class="text-white/80 text-sm leading-relaxed font-light">
@@ -974,14 +970,14 @@
                                     Name *</label>
                                 <input type="text" id="full-name" name="fullName" required
                                     placeholder="Enter your full name"
-                                    class="w-full px-4 py-3.5 bg-offwhite border border-softgrey focus:border-gold focus:bg-white focus:outline-none text-sm transition-colors" />
+                                    class="w-full px-4 py-3.5  border border-softgrey focus:border-gold focus:bg-white focus:outline-none text-sm transition-colors" />
                             </div>
                             <div>
                                 <label for="email"
                                     class="block text-[11px] uppercase tracking-[0.2em] text-charcoal/70 font-semibold mb-2">Email
                                     Address *</label>
                                 <input type="email" id="email" name="email" required placeholder="name@example.com"
-                                    class="w-full px-4 py-3.5 bg-offwhite border border-softgrey focus:border-gold focus:bg-white focus:outline-none text-sm transition-colors" />
+                                    class="w-full px-4 py-3.5  border border-softgrey focus:border-gold focus:bg-white focus:outline-none text-sm transition-colors" />
                             </div>
                         </div>
 
@@ -991,14 +987,14 @@
                                     class="block text-[11px] uppercase tracking-[0.2em] text-charcoal/70 font-semibold mb-2">Phone
                                     Number *</label>
                                 <input type="tel" id="phone" name="phone" required placeholder="+91 98XXX XXXXX"
-                                    class="w-full px-4 py-3.5 bg-offwhite border border-softgrey focus:border-gold focus:bg-white focus:outline-none text-sm transition-colors" />
+                                    class="w-full px-4 py-3.5  border border-softgrey focus:border-gold focus:bg-white focus:outline-none text-sm transition-colors" />
                             </div>
                             <div>
                                 <label for="interest"
                                     class="block text-[11px] uppercase tracking-[0.2em] text-charcoal/70 font-semibold mb-2">Interested
                                     In *</label>
                                 <select id="interest" name="interest" required
-                                    class="w-full px-4 py-3.5 bg-offwhite border border-softgrey focus:border-gold focus:bg-white focus:outline-none text-sm transition-colors">
+                                    class="w-full px-4 py-3.5  border border-softgrey focus:border-gold focus:bg-white focus:outline-none text-sm transition-colors">
                                     <option value="">Select a vertical</option>
                                     <option value="Real Estate">Real Estate</option>
                                     <option value="Hotels & Hospitality">Hotels &amp; Hospitality</option>
@@ -1015,14 +1011,14 @@
                                 *</label>
                             <textarea id="message" name="message" rows="4" required
                                 placeholder="Tell us about your enquiry..."
-                                class="w-full px-4 py-3.5 bg-offwhite border border-softgrey focus:border-gold focus:bg-white focus:outline-none text-sm transition-colors resize-none"></textarea>
+                                class="w-full px-4 py-3.5  border border-softgrey focus:border-gold focus:bg-white focus:outline-none text-sm transition-colors resize-none"></textarea>
                         </div>
 
                         <div id="form-feedback" class="hidden p-4 text-sm" role="status" aria-live="polite"></div>
 
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
                             <button type="submit"
-                                class="inline-flex items-center justify-center gap-3 px-8 py-4 bg-navy hover:bg-gold text-white text-[11px] uppercase tracking-[0.22em] font-semibold transition-colors duration-300">
+                                class="inline-flex items-center justify-center gap-3 px-8 py-4 border border-navy text-navy hover:bg-navy hover:text-white text-[11px] uppercase tracking-[0.22em] font-semibold transition-colors duration-300">
                                 <span>Submit Enquiry</span>
                                 <i data-lucide="send" class="w-4 h-4"></i>
                             </button>
@@ -1045,7 +1041,7 @@
             <div class="text-center mb-16 gsap-heading">
                 <span
                     class="block text-gold text-[11px] uppercase tracking-[0.28em] font-semibold mb-3">Information</span>
-                <h2 class="  text-4xl md:text-5xl text-charcoal">Frequently Asked Questions</h2>
+                <h2 class="text-3xl md:text-4xl text-charcoal">Frequently Asked Questions</h2>
             </div>
 
             <div class="divide-y divide-softgrey border-t border-b border-softgrey" id="faq-accordion">
@@ -1212,7 +1208,7 @@
     <!-- ===================================================================== -->
     <!-- SECTION 12: CONTACT / VISIT US                                        -->
     <!-- ===================================================================== -->
-    <section id="contact" class="py-28 md:py-36 bg-offwhite border-t border-softgrey">
+    <section id="contact" class="py-28 md:py-36 ">
         <div class="max-w-[1440px] mx-auto px-6 md:px-12">
             <div class="grid lg:grid-cols-12 gap-12 items-stretch">
 
@@ -1223,7 +1219,7 @@
                             <span class="text-gold text-[11px] uppercase tracking-[0.28em] font-semibold">Visit
                                 Us</span>
                         </div>
-                        <h2 class="  text-4xl md:text-5xl text-charcoal mb-10">Corporate Office</h2>
+                        <h2 class="text-3xl md:text-4xl text-charcoal mb-10">Corporate Office</h2>
 
                         <div class="space-y-6 text-charcoal/80">
                             <div class="flex items-start gap-4">
@@ -1278,7 +1274,7 @@
                     <div class="flex flex-wrap gap-4 mt-10">
                         <a href="https://maps.google.com/?q=Vinod+Tower+Jodhpur" target="_blank"
                             rel="noopener noreferrer"
-                            class="inline-flex items-center gap-2.5 px-7 py-3.5 bg-navy hover:bg-gold text-white text-[11px] uppercase tracking-[0.22em] font-semibold transition-colors duration-300">
+                            class="inline-flex items-center gap-2.5 px-7 py-3.5 border border-navy text-navy hover:bg-navy hover:text-white text-[11px] uppercase tracking-[0.22em] font-semibold transition-colors duration-300">
                             <span>Get Directions</span>
                             <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
                         </a>
@@ -1312,11 +1308,9 @@
 
                 <!-- Brand Column -->
                 <div class="lg:col-span-4 space-y-5">
-                    <div class="inline-flex items-center gap-3 bg-white px-3.5 py-2">
-                        <img src="https://www.vinodgroup.com/wp-content/uploads/2020/12/cropped-logo_01.png"
-                            alt="Vinod Group Logo" class="h-10 w-auto object-contain" />
-                    </div>
-                    <p class="  italic text-xl text-gold">"Your Trust Is Our Strength"</p>
+                    <img src="./assets/images/vinod-logo.png" alt="Vinod Group Logo"
+                        class="h-10 w-auto object-contain" />
+                    <p class="italic text-xl text-skyaccent">"Your Trust Is Our Strength"</p>
                     <p class="text-white/70 text-sm leading-relaxed max-w-sm font-light">
                         Established in 1997 in Jodhpur, Rajasthan, Vinod Group of Companies is a diversified business
                         group committed to integrity, quality, and long-term value creation.
@@ -1324,21 +1318,21 @@
                     <!-- Inline SVG Social Media Icons (Guaranteed High-Contrast Visibility) -->
                     <div class="flex items-center gap-3 pt-2">
                         <a href="#contact" aria-label="LinkedIn"
-                            class="w-10 h-10 border border-gold/50 bg-white/5 hover:bg-gold text-gold hover:text-charcoal flex items-center justify-center transition-all duration-300">
+                            class="w-10 h-10 border border-skyaccent/50 bg-white/5 hover:bg-skyaccent text-skyaccent hover:text-charcoal flex items-center justify-center transition-all duration-300">
                             <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                                 <path
                                     d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
                             </svg>
                         </a>
                         <a href="#contact" aria-label="Facebook"
-                            class="w-10 h-10 border border-gold/50 bg-white/5 hover:bg-gold text-gold hover:text-charcoal flex items-center justify-center transition-all duration-300">
+                            class="w-10 h-10 border border-skyaccent/50 bg-white/5 hover:bg-skyaccent text-skyaccent hover:text-charcoal flex items-center justify-center transition-all duration-300">
                             <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                                 <path
                                     d="M12 2.04c-5.5 0-10 4.49-10 10.02 0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 0 0 8.44-9.9c0-5.53-4.5-10.02-10-10.02z" />
                             </svg>
                         </a>
                         <a href="#contact" aria-label="Instagram"
-                            class="w-10 h-10 border border-gold/50 bg-white/5 hover:bg-gold text-gold hover:text-charcoal flex items-center justify-center transition-all duration-300">
+                            class="w-10 h-10 border border-skyaccent/50 bg-white/5 hover:bg-skyaccent text-skyaccent hover:text-charcoal flex items-center justify-center transition-all duration-300">
                             <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                                 <path
                                     d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z" />
@@ -1349,37 +1343,46 @@
 
                 <!-- Quick Links -->
                 <div class="lg:col-span-2">
-                    <h4 class="text-[11px] uppercase tracking-[0.24em] text-gold font-semibold mb-6">Quick Links</h4>
+                    <h4 class="text-[11px] uppercase tracking-[0.24em] text-skyaccent font-semibold mb-6">Quick Links
+                    </h4>
                     <ul class="space-y-3.5 text-sm text-white/75 font-light">
-                        <li><a href="#hero" class="hover:text-gold transition-colors">Home</a></li>
-                        <li><a href="#about" class="hover:text-gold transition-colors">About Us</a></li>
-                        <li><a href="#leadership" class="hover:text-gold transition-colors">Chairman's Desk</a></li>
-                        <li><a href="#faq" class="hover:text-gold transition-colors">FAQ</a></li>
-                        <li><a href="#contact" class="hover:text-gold transition-colors">Contact Us</a></li>
+                        <li><a href="#hero" class="hover:text-skyaccent transition-colors">Home</a></li>
+                        <li><a href="#about" class="hover:text-skyaccent transition-colors">About Us</a></li>
+                        <li><a href="#leadership" class="hover:text-skyaccent transition-colors">Chairman's Desk</a>
+                        </li>
+                        <li><a href="#faq" class="hover:text-skyaccent transition-colors">FAQ</a></li>
+                        <li><a href="#contact" class="hover:text-skyaccent transition-colors">Contact Us</a></li>
                     </ul>
                 </div>
 
                 <!-- Our Businesses -->
                 <div class="lg:col-span-3">
-                    <h4 class="text-[11px] uppercase tracking-[0.24em] text-gold font-semibold mb-6">Our Businesses</h4>
+                    <h4 class="text-[11px] uppercase tracking-[0.24em] text-skyaccent font-semibold mb-6">Our Businesses
+                    </h4>
                     <ul class="space-y-3.5 text-sm text-white/75 font-light">
-                        <li><a href="#businesses" class="hover:text-gold transition-colors">Vinod Infra Developers
+                        <li><a href="#businesses" class="hover:text-skyaccent transition-colors">Vinod Infra Developers
                                 Ltd.</a></li>
-                        <li><a href="#businesses" class="hover:text-gold transition-colors">Siddharth Hotels</a></li>
-                        <li><a href="#businesses" class="hover:text-gold transition-colors">Vinod Shares Limited</a>
+                        <li><a href="#businesses" class="hover:text-skyaccent transition-colors">Siddharth Hotels</a>
                         </li>
-                        <li><a href="#social-responsibility" class="hover:text-gold transition-colors">Siddharth Social
+                        <li><a href="#businesses" class="hover:text-skyaccent transition-colors">Vinod Shares
+                                Limited</a>
+                        </li>
+                        <li><a href="#social-responsibility" class="hover:text-skyaccent transition-colors">Siddharth
+                                Social
                                 Services</a></li>
                     </ul>
                 </div>
 
                 <!-- Our Projects & Contact -->
                 <div class="lg:col-span-3">
-                    <h4 class="text-[11px] uppercase tracking-[0.24em] text-gold font-semibold mb-6">Our Projects</h4>
+                    <h4 class="text-[11px] uppercase tracking-[0.24em] text-skyaccent font-semibold mb-6">Our Projects
+                    </h4>
                     <ul class="space-y-3.5 text-sm text-white/75 font-light mb-6">
-                        <li><a href="#projects" class="hover:text-gold transition-colors">Siddharth Avenue</a></li>
-                        <li><a href="#projects" class="hover:text-gold transition-colors">Siddharth Residency</a></li>
-                        <li><a href="#projects" class="hover:text-gold transition-colors">The Grand Siddharth Hotel</a>
+                        <li><a href="#projects" class="hover:text-skyaccent transition-colors">Siddharth Avenue</a></li>
+                        <li><a href="#projects" class="hover:text-skyaccent transition-colors">Siddharth Residency</a>
+                        </li>
+                        <li><a href="#projects" class="hover:text-skyaccent transition-colors">The Grand Siddharth
+                                Hotel</a>
                         </li>
                     </ul>
                     <p class="text-xs text-white/60 leading-relaxed">
@@ -1396,7 +1399,7 @@
                     <a href="#faq" class="hover:text-white transition-colors">Privacy Policy</a>
                     <a href="#faq" class="hover:text-white transition-colors">Terms &amp; Conditions</a>
                     <button id="back-to-top" type="button"
-                        class="inline-flex items-center gap-2 text-gold hover:text-white transition-colors uppercase tracking-widest font-semibold">
+                        class="inline-flex items-center gap-2 text-skyaccent hover:text-white transition-colors uppercase tracking-widest font-semibold">
                         <span>Top</span>
                         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
                             aria-hidden="true">
@@ -1424,7 +1427,7 @@
             </button>
             <span id="modal-eyebrow"
                 class="block text-gold text-xs uppercase tracking-[0.22em] font-semibold mb-2"></span>
-            <h3 id="modal-title" class="  text-3xl md:text-4xl text-charcoal mb-6"></h3>
+            <h3 id="modal-title" class="text-2xl md:text-3xl text-charcoal mb-6"></h3>
             <div id="modal-body" class="space-y-4 text-charcoal/80 text-sm md:text-base leading-relaxed"></div>
         </div>
     </div>
