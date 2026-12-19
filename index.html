@@ -69,7 +69,7 @@
 
                 <div class="relative group">
                     <a href="about-us.html" class="nav-link header-text text-[11px] uppercase tracking-[0.24em] font-medium text-white hover:text-skyaccent transition-colors inline-flex items-center gap-1.5 py-2">
-                        About Us
+                        Corporate
                         <i data-lucide="chevron-down" class="w-3.5 h-3.5 transition-transform duration-300 group-hover:rotate-180"></i>
                     </a>
                     <div class="absolute left-0 top-full pt-3 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300">
@@ -155,7 +155,7 @@
     </header>
 
     <!-- Mobile Navigation Drawer -->
-    <div id="mobile-drawer" class="fixed inset-0 z-50 bg-charcoal text-white transform translate-x-full transition-transform duration-500 ease-out flex flex-col justify-between p-8 lg:hidden" aria-hidden="true">
+    <div id="mobile-drawer" class="fixed inset-0 z-50 bg-charcoal text-white transform translate-x-full transition-transform duration-500 ease-out flex flex-col justify-between p-8 overflow-y-auto lg:hidden" aria-hidden="true">
         <div class="flex items-center justify-between border-b border-white/10 pb-6">
             <span class="font-serif text-2xl tracking-[0.2em] uppercase text-white">Vinod Group</span>
             <button id="mobile-close-btn" type="button" class="p-2 text-white hover:text-skyaccent transition-colors" aria-label="Close Navigation Menu">
@@ -163,12 +163,72 @@
             </button>
         </div>
 
-        <nav class="flex flex-col gap-5 my-auto" aria-label="Mobile Navigation">
+        <nav class="flex flex-col gap-4 my-auto py-6 overflow-y-auto" aria-label="Mobile Navigation">
             <a href="index.html" class="mobile-nav-link text-2xl text-white hover:text-skyaccent transition-colors">Home</a>
-            <a href="about-us.html" class="mobile-nav-link text-2xl text-white hover:text-skyaccent transition-colors">About Us</a>
-            <a href="chairmans-desk.html" class="mobile-nav-link text-2xl text-white hover:text-skyaccent transition-colors">Chairman's Desk</a>
-            <a href="real-estate.html" class="mobile-nav-link text-2xl text-white hover:text-skyaccent transition-colors">Our Businesses</a>
-            <a href="projects.html" class="mobile-nav-link text-2xl text-white hover:text-skyaccent transition-colors">Projects</a>
+
+            <!-- Corporate Accordion -->
+            <div class="border-b border-white/10 pb-3">
+                <div class="flex items-center justify-between">
+                    <a href="about-us.html" class="mobile-nav-link text-2xl text-white hover:text-skyaccent transition-colors">Corporate</a>
+                    <button type="button" class="mobile-acc-btn w-9 h-9 flex items-center justify-center text-skyaccent text-2xl font-light" aria-expanded="false" aria-controls="mob-corporate" aria-label="Toggle Corporate submenu">
+                        <span class="mobile-acc-icon">+</span>
+                    </button>
+                </div>
+                <div id="mob-corporate" class="hidden mt-2.5 pl-4 flex flex-col gap-2 text-sm text-white/75">
+                    <a href="about-us.html" class="mobile-nav-link hover:text-skyaccent">Company Profile</a>
+                    <a href="chairmans-desk.html" class="mobile-nav-link hover:text-skyaccent">Chairman's Desk</a>
+                    <a href="mission-vision.html" class="mobile-nav-link hover:text-skyaccent">Mission &amp; Vision</a>
+                </div>
+            </div>
+
+            <!-- Our Businesses Accordion (including Vinod Infra Developers nested items) -->
+            <div class="border-b border-white/10 pb-3">
+                <div class="flex items-center justify-between">
+                    <a href="real-estate.html" class="mobile-nav-link text-2xl text-white hover:text-skyaccent transition-colors">Our Businesses</a>
+                    <button type="button" class="mobile-acc-btn w-9 h-9 flex items-center justify-center text-skyaccent text-2xl font-light" aria-expanded="false" aria-controls="mob-businesses" aria-label="Toggle Our Businesses submenu">
+                        <span class="mobile-acc-icon">+</span>
+                    </button>
+                </div>
+                <div id="mob-businesses" class="hidden mt-2.5 pl-4 flex flex-col gap-2.5 text-sm text-white/80">
+                    <div>
+                        <div class="flex items-center justify-between">
+                            <a href="real-estate.html" class="mobile-nav-link hover:text-skyaccent font-medium">Vinod Infra Developers Ltd.</a>
+                            <button type="button" class="mobile-acc-btn w-7 h-7 flex items-center justify-center text-skyaccent text-lg" aria-expanded="false" aria-controls="mob-infra-sub" aria-label="Toggle Vinod Infra projects">
+                                <span class="mobile-acc-icon">+</span>
+                            </button>
+                        </div>
+                        <div id="mob-infra-sub" class="hidden mt-2 pl-4 flex flex-col gap-1.5 text-xs text-white/65">
+                            <a href="the-grand-siddharth-hotel.html" class="mobile-nav-link hover:text-skyaccent">The Grand Siddharth Hotel</a>
+                            <a href="hotel-siddharth-international.html" class="mobile-nav-link hover:text-skyaccent">Hotel Siddharth International</a>
+                            <a href="siddharth-avenue.html" class="mobile-nav-link hover:text-skyaccent">Siddharth Avenue</a>
+                            <a href="siddharth-residency.html" class="mobile-nav-link hover:text-skyaccent">Siddharth Residency</a>
+                            <a href="hotel-siddharth-express.html" class="mobile-nav-link hover:text-skyaccent">Hotel Siddharth Express</a>
+                            <a href="siddharth-heritage.html" class="mobile-nav-link hover:text-skyaccent">Siddharth Heritage</a>
+                            <a href="vs-mall.html" class="mobile-nav-link hover:text-skyaccent">VS Mall</a>
+                        </div>
+                    </div>
+                    <a href="hospitality.html" class="mobile-nav-link hover:text-skyaccent">Siddharth Hotels</a>
+                    <a href="shares-commodities.html" class="mobile-nav-link hover:text-skyaccent">Vinod Shares Limited</a>
+                    <a href="social-services.html" class="mobile-nav-link hover:text-skyaccent">Siddharth Social Services</a>
+                </div>
+            </div>
+
+            <!-- Projects Accordion -->
+            <div class="border-b border-white/10 pb-3">
+                <div class="flex items-center justify-between">
+                    <a href="projects.html" class="mobile-nav-link text-2xl text-white hover:text-skyaccent transition-colors">Projects</a>
+                    <button type="button" class="mobile-acc-btn w-9 h-9 flex items-center justify-center text-skyaccent text-2xl font-light" aria-expanded="false" aria-controls="mob-projects" aria-label="Toggle Projects submenu">
+                        <span class="mobile-acc-icon">+</span>
+                    </button>
+                </div>
+                <div id="mob-projects" class="hidden mt-2.5 pl-4 flex flex-col gap-2 text-sm text-white/75">
+                    <a href="projects.html" class="mobile-nav-link hover:text-skyaccent">All Projects</a>
+                    <a href="projects.html?category=residential" class="mobile-nav-link hover:text-skyaccent">Residential</a>
+                    <a href="projects.html?category=commercial" class="mobile-nav-link hover:text-skyaccent">Commercial</a>
+                    <a href="projects.html?category=hospitality" class="mobile-nav-link hover:text-skyaccent">Hospitality</a>
+                </div>
+            </div>
+
             <a href="faq.html" class="mobile-nav-link text-2xl text-white hover:text-skyaccent transition-colors">FAQs</a>
         </nav>
 

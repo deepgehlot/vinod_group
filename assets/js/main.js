@@ -38,6 +38,22 @@ document.addEventListener('DOMContentLoaded', () => {
   mobileCloseBtn.addEventListener('click', () => toggleDrawer(false));
   mobileNavLinks.forEach(link => link.addEventListener('click', () => toggleDrawer(false)));
 
+  // Mobile Drawer Accordion Toggles (+ / -)
+  document.querySelectorAll('.mobile-acc-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const targetId = btn.getAttribute('aria-controls');
+      const panel = document.getElementById(targetId);
+      if (!panel) return;
+      const isOpen = !panel.classList.contains('hidden');
+      panel.classList.toggle('hidden', isOpen);
+      btn.setAttribute('aria-expanded', String(!isOpen));
+      const iconSpan = btn.querySelector('.mobile-acc-icon');
+      if (iconSpan) {
+        iconSpan.textContent = isOpen ? '+' : '−';
+      }
+    });
+  });
+
   // ------------------------------------------------------------------
   // 3. Hero Slider
   // ------------------------------------------------------------------
