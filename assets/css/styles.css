@@ -172,6 +172,35 @@ p {
   }
 }
 
+/* About Us: Pinned Mission -> Vision Transition (Desktop) */
+@media (min-width: 1024px) {
+  .mission-text-stage {
+    position: relative;
+    min-height: 270px;
+  }
+  .mission-panel {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  #vision-panel {
+    opacity: 0;
+    transform: translateY(36px);
+    pointer-events: none;
+  }
+  .mission-img-stage {
+    position: relative;
+  }
+  #vision-img-layer {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transform: scale(1.06);
+  }
+}
+
 /* Editorial Card Hover Zoom */
 .editorial-card-img {
   transition: transform 1.05s cubic-bezier(0.22, 1, 0.36, 1);

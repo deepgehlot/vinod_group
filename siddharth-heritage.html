@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Siddharth Heritage | Vinod Group of Companies</title>
+    <meta name="description" content="Siddharth Heritage — Luxury poolside oasis, EDL nightclub, fine dining, and event spaces." />
+    <link rel="icon" href="https://www.vinodgroup.com/wp-content/uploads/2017/04/favicon.png" type="image/png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.cdnfonts.com/css/optima" rel="stylesheet" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#173B59',
+                        charcoal: '#202B35',
+                        gold: '#173B59',
+                        skyaccent: '#7FB3D5',
+                        'gold-light': '#235784',
+                        offwhite: '#F5F5F3',
+                        softgrey: '#E8E8E5',
+                    },
+                    fontFamily: {
+                        serif: ['"Optima"', 'Candara', 'sans-serif'],
+                        sans: ['"Poppins"', 'system-ui', 'sans-serif'],
+                    },
+                    letterSpacing: {
+                        editorial: '0.24em',
+                    }
+                }
+            }
+        };
+    </script>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <meta name="keywords" content="Siddharth Heritage Jodhpur, EDL nightclub Jodhpur, poolside restaurant Jodhpur, Vinod Group" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Hotel","name":"Siddharth Heritage","address":{"@type":"PostalAddress","addressLocality":"Jodhpur, Rajasthan","addressCountry":"IN"},"provider":{"@type":"Organization","name":"Vinod Group of Companies"}}</script>
+</head>
+<body class="bg-white text-charcoal selection:bg-navy selection:text-white">
+
+    <!-- ===================================================================== -->
+    <!-- HEADER / NAVIGATION                                                   -->
+    <!-- ===================================================================== -->
+    <header id="site-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500 py-5">
+        <div class="max-w-[1440px] mx-auto px-6 md:px-12 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3.5 group focus:outline-none" aria-label="Vinod Group of Companies Home">
+                <img src="./assets/images/newLogo.png" alt="Vinod Group of Companies Logo" class="h-9 md:h-10 w-auto object-contain" />
+            </a>
+
+            <nav class="hidden lg:flex items-center gap-9" aria-label="Primary Navigation">
+                <a href="index.html" class="nav-link header-text text-[11px] uppercase tracking-[0.24em] font-medium text-white hover:text-skyaccent transition-colors">Home</a>
+
+                <div class="relative group">
+                    <a href="about-us.html" class="nav-link header-text text-[11px] uppercase tracking-[0.24em] font-medium text-white hover:text-skyaccent transition-colors inline-flex items-center gap-1.5 py-2">
+                        About Us
+                        <i data-lucide="chevron-down" class="w-3.5 h-3.5 transition-transform duration-300 group-hover:rotate-180"></i>
+                    </a>
+                    <div class="absolute left-0 top-full pt-3 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300">
+                        <div class="w-60 bg-white border border-softgrey shadow-xl py-2.5">
+                            <a href="about-us.html" class="block px-6 py-2.5 hover:bg-offwhite transition-colors text-sm font-medium text-charcoal">Company Profile</a>
+                            <a href="chairmans-desk.html" class="block px-6 py-2.5 hover:bg-offwhite transition-colors text-sm font-medium text-charcoal">Chairman's Desk</a>
+                            <a href="mission-vision.html" class="block px-6 py-2.5 hover:bg-offwhite transition-colors text-sm font-medium text-charcoal">Mission &amp; Vision</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative group">
+                    <a href="real-estate.html" class="nav-link header-text text-[11px] uppercase tracking-[0.24em] font-medium text-white hover:text-skyaccent transition-colors inline-flex items-center gap-1.5 py-2">
+                        Our Businesses
+                        <i data-lucide="chevron-down" class="w-3.5 h-3.5 transition-transform duration-300 group-hover:rotate-180"></i>
+                    </a>
+                    <div class="absolute left-0 top-full pt-3 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300">
+                        <div class="w-72 bg-white border border-softgrey shadow-xl py-3">
+                            <div class="relative group/sub">
+                                <a href="real-estate.html" class="flex items-center justify-between px-6 py-3 hover:bg-offwhite transition-colors">
+                                    <div>
+                                        <span class="block text-[10px] tracking-[0.22em] uppercase text-gold font-semibold">Real Estate</span>
+                                        <span class="block text-sm font-medium text-charcoal">Vinod Infra Developers Ltd.</span>
+                                    </div>
+                                    <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-charcoal/50"></i>
+                                </a>
+                                <div class="absolute left-full top-0 pl-1 opacity-0 invisible translate-x-1 group-hover/sub:opacity-100 group-hover/sub:visible group-hover/sub:translate-x-0 transition-all duration-250">
+                                    <div class="w-64 bg-white border border-softgrey shadow-xl py-2.5">
+                                        <a href="the-grand-siddharth-hotel.html" class="block px-5 py-2.5 hover:bg-offwhite transition-colors text-xs uppercase tracking-[0.14em] font-medium text-charcoal">The Grand Siddharth Hotel</a>
+                                        <a href="hotel-siddharth-international.html" class="block px-5 py-2.5 hover:bg-offwhite transition-colors text-xs uppercase tracking-[0.14em] font-medium text-charcoal">Hotel Siddharth International</a>
+                                        <a href="siddharth-avenue.html" class="block px-5 py-2.5 hover:bg-offwhite transition-colors text-xs uppercase tracking-[0.14em] font-medium text-charcoal">Siddharth Avenue</a>
+                                        <a href="siddharth-residency.html" class="block px-5 py-2.5 hover:bg-offwhite transition-colors text-xs uppercase tracking-[0.14em] font-medium text-charcoal">Siddharth Residency</a>
+                                        <a href="hotel-siddharth-express.html" class="block px-5 py-2.5 hover:bg-offwhite transition-colors text-xs uppercase tracking-[0.14em] font-medium text-charcoal">Hotel Siddharth Express</a>
+                                        <a href="siddharth-heritage.html" class="block px-5 py-2.5 hover:bg-offwhite transition-colors text-xs uppercase tracking-[0.14em] font-medium text-charcoal">Siddharth Heritage</a>
+                                        <a href="vs-mall.html" class="block px-5 py-2.5 hover:bg-offwhite transition-colors text-xs uppercase tracking-[0.14em] font-medium text-charcoal">VS Mall</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <a href="hospitality.html" class="block px-6 py-3 hover:bg-offwhite transition-colors">
+                                <span class="block text-[10px] tracking-[0.22em] uppercase text-gold font-semibold">Hotels &amp; Hospitality</span>
+                                <span class="block text-sm font-medium text-charcoal">Siddharth Hotels</span>
+                            </a>
+                            <a href="shares-commodities.html" class="block px-6 py-3 hover:bg-offwhite transition-colors">
+                                <span class="block text-[10px] tracking-[0.22em] uppercase text-gold font-semibold">Shares &amp; Commodities</span>
+                                <span class="block text-sm font-medium text-charcoal">Vinod Shares Limited</span>
+                            </a>
+                            <a href="social-services.html" class="block px-6 py-3 hover:bg-offwhite transition-colors">
+                                <span class="block text-[10px] tracking-[0.22em] uppercase text-gold font-semibold">Social Services</span>
+                                <span class="block text-sm font-medium text-charcoal">Siddharth Social Services</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative group">
+                    <a href="projects.html" class="nav-link header-text text-[11px] uppercase tracking-[0.24em] font-medium text-white hover:text-skyaccent transition-colors inline-flex items-center gap-1.5 py-2">
+                        Projects
+                        <i data-lucide="chevron-down" class="w-3.5 h-3.5 transition-transform duration-300 group-hover:rotate-180"></i>
+                    </a>
+                    <div class="absolute left-0 top-full pt-3 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300">
+                        <div class="w-56 bg-white border border-softgrey shadow-xl py-2.5">
+                            <a href="projects.html" class="block px-6 py-2.5 hover:bg-offwhite transition-colors text-sm font-medium text-charcoal">All Projects</a>
+                            <a href="projects.html?category=residential" class="block px-6 py-2.5 hover:bg-offwhite transition-colors text-sm font-medium text-charcoal">Residential</a>
+                            <a href="projects.html?category=commercial" class="block px-6 py-2.5 hover:bg-offwhite transition-colors text-sm font-medium text-charcoal">Commercial</a>
+                            <a href="projects.html?category=hospitality" class="block px-6 py-2.5 hover:bg-offwhite transition-colors text-sm font-medium text-charcoal">Hospitality</a>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="faq.html" class="nav-link header-text text-[11px] uppercase tracking-[0.24em] font-medium text-white hover:text-skyaccent transition-colors">FAQs</a>
+            </nav>
+
+            <div class="flex items-center gap-4">
+                <a href="contact-us.html" class="header-cta hidden md:inline-flex items-center gap-2 px-6 py-2.5 border border-white/40 hover:border-skyaccent text-white hover:text-skyaccent text-[11px] uppercase tracking-[0.22em] font-medium transition-all duration-300">
+                    <span>Enquire Now</span>
+                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                </a>
+                <button id="mobile-menu-btn" type="button" class="lg:hidden header-text text-white p-2 focus:outline-none" aria-label="Open Navigation Menu" aria-expanded="false">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="fixed inset-0 z-50 bg-charcoal text-white transform translate-x-full transition-transform duration-500 ease-out flex flex-col justify-between p-8 lg:hidden" aria-hidden="true">
+        <div class="flex items-center justify-between border-b border-white/10 pb-6">
+            <span class="font-serif text-2xl tracking-[0.2em] uppercase text-white">Vinod Group</span>
+            <button id="mobile-close-btn" type="button" class="p-2 text-white hover:text-skyaccent transition-colors" aria-label="Close Navigation Menu">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <nav class="flex flex-col gap-5 my-auto" aria-label="Mobile Navigation">
+            <a href="index.html" class="mobile-nav-link text-2xl text-white hover:text-skyaccent transition-colors">Home</a>
+            <a href="about-us.html" class="mobile-nav-link text-2xl text-white hover:text-skyaccent transition-colors">About Us</a>
+            <a href="real-estate.html" class="mobile-nav-link text-2xl text-white hover:text-skyaccent transition-colors">Our Businesses</a>
+            <a href="siddharth-avenue.html" class="mobile-nav-link text-2xl text-white hover:text-skyaccent transition-colors">Projects</a>
+            <a href="contact-us.html" class="mobile-nav-link text-2xl text-white hover:text-skyaccent transition-colors">Contact</a>
+        </nav>
+
+        <div class="border-t border-white/10 pt-6 space-y-4">
+            <a href="contact-us.html" class="mobile-nav-link block w-full text-center py-3.5 border border-white/40 hover:border-skyaccent text-white hover:text-skyaccent text-xs uppercase tracking-[0.22em] font-medium transition-colors">Enquire Now</a>
+            <p class="text-xs text-white/60 text-center">401, Vinod Tower, Jodhpur · +91 95294 00400</p>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- PAGE HERO                                                             -->
+    <!-- ===================================================================== -->
+    <section class="relative min-h-[54vh] flex items-end pb-16 pt-36 overflow-hidden bg-navy text-white">
+        <div class="absolute inset-0 z-0">
+            <img src="https://www.vinodgroup.com/wp-content/uploads/2023/12/IMG_2905-scaled-1024x683.jpg" alt="Siddharth Heritage" class="w-full h-full object-cover object-center opacity-55" />
+            <div class="absolute inset-0 bg-gradient-to-t from-charcoal/95 via-navy/75 to-navy/60"></div>
+        </div>
+        <div class="relative z-10 max-w-[1440px] mx-auto px-6 md:px-12 w-full">
+            <div class="hero-reveal flex items-center gap-3 mb-4">
+                <span class="w-8 h-[1px] bg-skyaccent"></span>
+                <span class="text-skyaccent text-[11px] uppercase tracking-[0.3em] font-semibold">Our Projects · Hospitality & Leisure</span>
+            </div>
+            <h1 class="hero-reveal text-3xl sm:text-4xl md:text-5xl text-white font-normal leading-tight mb-4">Siddharth Heritage</h1>
+            <p class="hero-reveal text-white/80 text-sm md:text-base max-w-2xl font-light leading-relaxed">Where luxury meets leisure — lush gardens, poolside oasis, EDL nightclub, and open-air & indoor dining.</p>
+        </div>
+    </section>
+
+    <main>
+
+    <!-- Verified Project Key Facts & Breadcrumb (SEO) -->
+    <section class="py-10 bg-white">
+        <div class="max-w-[1440px] mx-auto px-6 md:px-12">
+            <nav aria-label="Breadcrumb" class="mb-6 text-[11px] uppercase tracking-[0.2em] text-charcoal/55 flex flex-wrap items-center gap-2">
+                <a href="index.html" class="hover:text-navy transition-colors">Home</a>
+                <span>/</span>
+                <a href="projects.html" class="hover:text-navy transition-colors">Projects</a>
+                <span>/</span>
+                <span class="text-navy font-semibold">Siddharth Heritage</span>
+            </nav>
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 pt-2">
+                <div><span class="block text-[10px] uppercase tracking-[0.22em] text-navy font-semibold mb-1">Category</span><span class="block font-serif text-lg md:text-xl text-charcoal">Hospitality & Leisure</span></div>
+                <div><span class="block text-[10px] uppercase tracking-[0.22em] text-navy font-semibold mb-1">Location</span><span class="block font-serif text-lg md:text-xl text-charcoal">Jodhpur, Rajasthan</span></div>
+                <div><span class="block text-[10px] uppercase tracking-[0.22em] text-navy font-semibold mb-1">Dining</span><span class="block font-serif text-lg md:text-xl text-charcoal">Open-Air & Indoor</span></div>
+                <div><span class="block text-[10px] uppercase tracking-[0.22em] text-navy font-semibold mb-1">Nightlife</span><span class="block font-serif text-lg md:text-xl text-charcoal">EDL Nightclub</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 md:py-28 bg-white overflow-hidden">
+        <div class="max-w-[1440px] mx-auto px-6 md:px-12">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+                <div class="lg:col-span-6 lg:order-1 gsap-slide-left">
+                    <div class="relative overflow-hidden aspect-[4/3] bg-white border border-softgrey">
+                        <img src="https://www.vinodgroup.com/wp-content/uploads/2023/12/IMG_2886-scaled-1024x683.jpg" alt="Siddharth Heritage Dining" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+                    </div>
+                </div>
+                <div class="lg:col-span-6 lg:order-2 gsap-slide-right space-y-5">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-[1px] bg-navy"></span>
+                        <span class="text-navy text-[11px] uppercase tracking-[0.28em] font-semibold">Poolside & Dining</span>
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl md:text-4xl text-charcoal leading-snug">Serene Escape & Culinary Delights</h2>
+                    <p class="text-charcoal/80 text-sm md:text-base leading-relaxed font-light">Nestled amidst lush greenery, Siddharth Heritage offers a serene escape with its picturesque garden and inviting poolside oasis. Our restaurant features both open-air and intimate indoor dining areas.</p>
+                    
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-20 md:py-28 bg-white overflow-hidden">
+        <div class="max-w-[1440px] mx-auto px-6 md:px-12">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+                <div class="lg:col-span-6 lg:order-2 gsap-slide-right">
+                    <div class="relative overflow-hidden aspect-[4/3] bg-white border border-softgrey">
+                        <img src="https://www.vinodgroup.com/wp-content/uploads/2023/12/a5545d82-6582-44a1-9d9d-2abf1edf69bd-1024x683.jpg" alt="Siddharth Heritage Events" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+                    </div>
+                </div>
+                <div class="lg:col-span-6 lg:order-1 gsap-slide-left space-y-5">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-[1px] bg-navy"></span>
+                        <span class="text-navy text-[11px] uppercase tracking-[0.28em] font-semibold">Nightlife & Events</span>
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl md:text-4xl text-charcoal leading-snug">EDL Nightclub & Private Soirées</h2>
+                    <p class="text-charcoal/80 text-sm md:text-base leading-relaxed font-light">As the sun sets, the energy transforms with EDL, our exclusive nightclub. With versatile spaces suited for private celebrations and corporate gatherings, every occasion becomes unforgettable.</p>
+                    
+                    <div class="pt-4"><a href="contact-us.html" class="inline-flex items-center gap-3 px-7 py-3.5 border border-navy text-navy hover:bg-navy hover:text-white text-[11px] uppercase tracking-[0.22em] font-semibold transition-colors duration-300"><span>Book an Event Enquiry</span><i data-lucide="arrow-right" class="w-4 h-4"></i></a></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Related Projects (Internal Linking for SEO) -->
+    <section class="py-16 md:py-24 bg-white">
+        <div class="max-w-[1440px] mx-auto px-6 md:px-12">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+                <div>
+                    <span class="block text-navy text-[11px] uppercase tracking-[0.28em] font-semibold mb-2">Explore More</span>
+                    <h2 class="text-2xl md:text-3xl text-charcoal">Related Projects</h2>
+                </div>
+                <a href="projects.html" class="text-[11px] uppercase tracking-[0.22em] font-semibold text-navy hover:underline">View All Projects &rarr;</a>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <a href="siddharth-avenue.html" class="group border border-softgrey bg-white block overflow-hidden"><div class="aspect-[16/10] overflow-hidden bg-white"><img src="https://www.vinodgroup.com/wp-content/uploads/2023/12/Picture1.jpg" alt="Siddharth Avenue by Vinod Group" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" /></div><div class="p-6"><span class="block text-[10px] uppercase tracking-[0.22em] text-navy font-semibold mb-1">Residential</span><h3 class="text-xl text-charcoal group-hover:text-navy transition-colors">Siddharth Avenue</h3></div></a>
+                <a href="siddharth-residency.html" class="group border border-softgrey bg-white block overflow-hidden"><div class="aspect-[16/10] overflow-hidden bg-white"><img src="https://www.vinodgroup.com/wp-content/uploads/2020/12/Siddharth-Residency_Entire-Building-1-min__1608099849_171.79.177.55.jpg" alt="Siddharth Residency by Vinod Group" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" /></div><div class="p-6"><span class="block text-[10px] uppercase tracking-[0.22em] text-navy font-semibold mb-1">Residential</span><h3 class="text-xl text-charcoal group-hover:text-navy transition-colors">Siddharth Residency</h3></div></a>
+                <a href="the-grand-siddharth-hotel.html" class="group border border-softgrey bg-white block overflow-hidden"><div class="aspect-[16/10] overflow-hidden bg-white"><img src="https://www.vinodgroup.com/wp-content/uploads/2021/01/THE-GRAND-SIDDHARTH-HOTEL-4.jpg" alt="The Grand Siddharth Hotel by Vinod Group" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" /></div><div class="p-6"><span class="block text-[10px] uppercase tracking-[0.22em] text-navy font-semibold mb-1">Hospitality</span><h3 class="text-xl text-charcoal group-hover:text-navy transition-colors">The Grand Siddharth Hotel</h3></div></a>
+            </div>
+        </div>
+    </section>
+    </main>
+
+
+    <!-- ===================================================================== -->
+    <!-- FOOTER                                                                -->
+    <!-- ===================================================================== -->
+    <footer id="site-footer" class="bg-charcoal text-white pt-24 pb-12">
+        <div class="max-w-[1440px] mx-auto px-6 md:px-12">
+            <div class="grid md:grid-cols-2 lg:grid-cols-12 gap-12 pb-16 border-b border-white/15">
+                <div class="lg:col-span-4 space-y-5">
+                    <img src="./assets/images/newLogo.png" alt="Vinod Group Logo" class="h-10 w-auto object-contain" />
+                    <p class="italic text-xl text-skyaccent">"Your Trust Is Our Strength"</p>
+                    <p class="text-white/70 text-sm leading-relaxed max-w-sm font-light">
+                        Established in 1997 in Jodhpur, Rajasthan, Vinod Group of Companies is a diversified business group committed to integrity, quality, and long-term value creation.
+                    </p>
+                    <div class="flex items-center gap-3 pt-2">
+                        <a href="contact-us.html" aria-label="LinkedIn" class="w-10 h-10 border border-skyaccent/50 bg-white/5 hover:bg-skyaccent text-skyaccent hover:text-charcoal flex items-center justify-center transition-all duration-300">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" /></svg>
+                        </a>
+                        <a href="contact-us.html" aria-label="Facebook" class="w-10 h-10 border border-skyaccent/50 bg-white/5 hover:bg-skyaccent text-skyaccent hover:text-charcoal flex items-center justify-center transition-all duration-300">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.04c-5.5 0-10 4.49-10 10.02 0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 0 0 8.44-9.9c0-5.53-4.5-10.02-10-10.02z" /></svg>
+                        </a>
+                        <a href="contact-us.html" aria-label="Instagram" class="w-10 h-10 border border-skyaccent/50 bg-white/5 hover:bg-skyaccent text-skyaccent hover:text-charcoal flex items-center justify-center transition-all duration-300">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z" /></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-2">
+                    <h4 class="text-[11px] uppercase tracking-[0.24em] text-skyaccent font-semibold mb-6">Corporate</h4>
+                    <ul class="space-y-3 text-sm text-white/75 font-light">
+                        <li><a href="about-us.html" class="hover:text-skyaccent transition-colors">About Us</a></li>
+                        <li><a href="chairmans-desk.html" class="hover:text-skyaccent transition-colors">Chairman's Desk</a></li>
+                        <li><a href="mission-vision.html" class="hover:text-skyaccent transition-colors">Our Mission &amp; Vision</a></li>
+                        <li><a href="contact-us.html" class="hover:text-skyaccent transition-colors">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="lg:col-span-3">
+                    <h4 class="text-[11px] uppercase tracking-[0.24em] text-skyaccent font-semibold mb-6">Our Businesses</h4>
+                    <ul class="space-y-3 text-sm text-white/75 font-light">
+                        <li><a href="real-estate.html" class="hover:text-skyaccent transition-colors">Real Estate · Vinod Infra</a></li>
+                        <li><a href="hospitality.html" class="hover:text-skyaccent transition-colors">Hotels &amp; Hospitality</a></li>
+                        <li><a href="shares-commodities.html" class="hover:text-skyaccent transition-colors">Shares &amp; Commodities</a></li>
+                        <li><a href="social-services.html" class="hover:text-skyaccent transition-colors">Siddharth Social Services</a></li>
+                    </ul>
+                </div>
+
+                <div class="lg:col-span-3">
+                    <h4 class="text-[11px] uppercase tracking-[0.24em] text-skyaccent font-semibold mb-6">Our Projects</h4>
+                    <ul class="space-y-2.5 text-sm text-white/75 font-light mb-5">
+                        <li><a href="siddharth-avenue.html" class="hover:text-skyaccent transition-colors">Siddharth Avenue</a></li>
+                        <li><a href="siddharth-residency.html" class="hover:text-skyaccent transition-colors">Siddharth Residency</a></li>
+                        <li><a href="the-grand-siddharth-hotel.html" class="hover:text-skyaccent transition-colors">The Grand Siddharth Hotel</a></li>
+                        <li><a href="vs-mall.html" class="hover:text-skyaccent transition-colors">VS Mall</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/60">
+                <p>Copyright &copy; 2026 Vinod Group of Companies. All rights reserved.</p>
+                <div class="flex items-center gap-6">
+                    <a href="faq.html" class="hover:text-white transition-colors">FAQ</a>
+                    <a href="privacy-policy.html" class="hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="terms-conditions.html" class="hover:text-white transition-colors">Terms &amp; Conditions</a>
+                    <a href="disclaimer.html" class="hover:text-white transition-colors">Disclaimer</a>
+                    <button id="back-to-top" type="button" class="inline-flex items-center gap-2 text-skyaccent hover:text-white transition-colors uppercase tracking-widest font-semibold">
+                        <span>Top</span>
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" /></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="assets/js/main.js"></script>
+
+    <!-- Floating Right-Center WhatsApp & Call Dock -->
+    <div class="fixed right-4 md:right-6 top-1/2 -translate-y-1/2 z-40 flex flex-col gap-3" aria-label="Quick Contact Actions">
+        <a href="https://wa.me/919529400400" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" title="WhatsApp Us"
+            class="w-11 h-11 rounded-full bg-[#25D366] text-white shadow-lg hover:scale-110 transition-transform duration-300 flex items-center justify-center">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m5.81 14.08c-.24.69-1.42 1.32-1.97 1.4-.51.07-1.15.1-1.85-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.59.84 2.05.91 2.2.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.17-.31.38-.45.51-.15.15-.31.31-.13.61.18.3.79 1.3 1.7 2.11 1.17 1.04 2.15 1.36 2.45 1.51.3.15.48.13.66-.08.18-.2.76-.89.96-1.19.2-.3.4-.25.67-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.07.12.07.72-.17 1.41z"/>
+            </svg>
+        </a>
+        <a href="tel:+919529400400" aria-label="Call Vinod Group" title="Call +91 95294 00400"
+            class="w-11 h-11 rounded-full bg-navy text-white shadow-lg hover:bg-charcoal hover:scale-110 transition-all duration-300 flex items-center justify-center">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+        </a>
+    </div>
+</body>
+</html>

@@ -26,6 +26,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const mobileCloseBtn = document.getElementById('mobile-close-btn');
   const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
 
+  
   const toggleDrawer = (open) => {
     mobileDrawer.classList.toggle('translate-x-full', !open);
     mobileDrawer.setAttribute('aria-hidden', String(!open));
@@ -266,13 +267,15 @@ document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('.open-project-modal').forEach(btn => {
     btn.addEventListener('click', () => openModal(btn.dataset.project));
   });
-  closeModalBtn.addEventListener('click', closeModal);
-  modal.addEventListener('click', (e) => {
-    if (e.target === modal) closeModal();
-  });
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal();
-  });
+  if (closeModalBtn && modal) {
+    closeModalBtn.addEventListener('click', closeModal);
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal();
+    });
+  }
 
   // ------------------------------------------------------------------
   // 8. Back to Top
@@ -384,16 +387,19 @@ document.addEventListener('DOMContentLoaded', () => {
       scrollTrigger: { trigger: '#about', start: 'top 72%', once: true }
     });
 
-    // Values / Why Choose stagger
-    gsap.from('.value-card', {
-      y: 30,
-      opacity: 0,
-      duration: 0.85,
-      stagger: 0.12,
-      ease: 'power3.out',
-      clearProps: 'transform',
-      scrollTrigger: { trigger: '#why-choose', start: 'top 72%', once: true }
-    });
+    // Values / Why Choose stagger (works on both index.html and about-us.html)
+    const valueCards = gsap.utils.toArray('.value-card');
+    if (valueCards.length > 0) {
+      gsap.from(valueCards, {
+        y: 30,
+        opacity: 0,
+        duration: 0.85,
+        stagger: 0.12,
+        ease: 'power3.out',
+        clearProps: 'transform',
+        scrollTrigger: { trigger: valueCards[0].closest('section'), start: 'top 74%', once: true }
+      });
+    }
 
     // Featured Projects Intro Text Entrance (triggers when user arrives at #projects)
     gsap.from('.project-intro-anim', {
@@ -484,6 +490,62 @@ document.addEventListener('DOMContentLoaded', () => {
             }
           });
         }
+      });
+    });
+
+    // About Us Page: Pinned Scroll Transition (Our Mission -> Scroll -> Our Vision)
+    const missionSection = document.getElementById('mission');
+    const missionPanel = document.getElementById('mission-panel');
+    const visionPanel = document.getElementById('vision-panel');
+    const missionImg = document.getElementById('mission-img-layer');
+    const visionImg = document.getElementById('vision-img-layer');
+
+    if (missionSection && missionPanel && visionPanel) {
+      mm.add('(min-width: 1024px)', () => {
+        const missionTl = gsap.timeline({
+          scrollTrigger: {
+            trigger: missionSection,
+            start: 'top top',
+            end: '+=200%',
+            pin: true,
+            scrub: 1
+          }
+        });
+
+        // Hold Our Mission clearly first, then smoothly transition to Our Vision on deeper scroll
+        missionTl
+          .to(missionPanel, { opacity: 0, y: -32, duration: 0.7, ease: 'power2.in' }, 0.9)
+          .fromTo(visionPanel, { opacity: 0, y: 36 }, { opacity: 1, y: 0, duration: 0.85, ease: 'power3.out' }, 1.2)
+          .to({}, { duration: 0.5 });
+
+        if (missionImg && visionImg) {
+          missionTl
+            .to(missionImg, { opacity: 0, scale: 1.05, duration: 0.8, ease: 'power2.inOut' }, 0.95)
+            .fromTo(visionImg, { opacity: 0, scale: 1.06 }, { opacity: 1, scale: 1, duration: 0.85, ease: 'power2.out' }, 1.05);
+        }
+      });
+    }
+
+    // Alternating Editorial Sections (Image Left / Content Right & vice versa)
+    gsap.utils.toArray('.gsap-slide-left').forEach(el => {
+      gsap.from(el, {
+        x: -36,
+        opacity: 0,
+        duration: 0.95,
+        ease: 'power3.out',
+        clearProps: 'transform',
+        scrollTrigger: { trigger: el, start: 'top 76%', once: true }
+      });
+    });
+
+    gsap.utils.toArray('.gsap-slide-right').forEach(el => {
+      gsap.from(el, {
+        x: 36,
+        opacity: 0,
+        duration: 0.95,
+        ease: 'power3.out',
+        clearProps: 'transform',
+        scrollTrigger: { trigger: el, start: 'top 76%', once: true }
       });
     });
 
