@@ -26,7 +26,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const mobileCloseBtn = document.getElementById('mobile-close-btn');
   const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
 
-  
+
   const toggleDrawer = (open) => {
     mobileDrawer.classList.toggle('translate-x-full', !open);
     mobileDrawer.setAttribute('aria-hidden', String(!open));
@@ -385,23 +385,27 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // About section reveal
-    gsap.from('.gsap-about-img', {
-      y: 40,
-      opacity: 0,
-      duration: 1,
-      ease: 'power3.out',
-      clearProps: 'transform',
-      scrollTrigger: { trigger: '#about', start: 'top 72%', once: true }
-    });
-    gsap.from('.gsap-about-text', {
-      y: 40,
-      opacity: 0,
-      duration: 1,
-      delay: 0.15,
-      ease: 'power3.out',
-      clearProps: 'transform',
-      scrollTrigger: { trigger: '#about', start: 'top 72%', once: true }
-    });
+    if (document.querySelector('.gsap-about-img')) {
+      gsap.from('.gsap-about-img', {
+        y: 40,
+        opacity: 0,
+        duration: 1,
+        ease: 'power3.out',
+        clearProps: 'transform',
+        scrollTrigger: { trigger: '#about', start: 'top 72%', once: true }
+      });
+    }
+    if (document.querySelector('.gsap-about-text')) {
+      gsap.from('.gsap-about-text', {
+        y: 40,
+        opacity: 0,
+        duration: 1,
+        delay: 0.15,
+        ease: 'power3.out',
+        clearProps: 'transform',
+        scrollTrigger: { trigger: '#about', start: 'top 72%', once: true }
+      });
+    }
 
     // Values / Why Choose stagger (works on both index.html and about-us.html)
     const valueCards = gsap.utils.toArray('.value-card');
@@ -452,6 +456,8 @@ document.addEventListener('DOMContentLoaded', () => {
           start: 'top top',
           end: () => `+=${Math.abs(getScrollAmount()) * 1.15}`,
           pin: true,
+          pinSpacing: true,
+          anticipatePin: 1,
           scrub: 1.2,
           invalidateOnRefresh: true,
           onUpdate: (self) => {

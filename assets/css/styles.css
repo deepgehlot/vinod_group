@@ -6,9 +6,12 @@
   --softgrey: #E8E8E5;
 }
 
-html,
+html {
+  overflow-x: clip;
+}
+
 body {
-  overflow-x: hidden;
+  overflow-x: clip;
   background-color: #FFFFFF;
   color: #202B35;
   font-family: 'Poppins', system-ui, sans-serif;
